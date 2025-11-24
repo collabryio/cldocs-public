@@ -1,0 +1,201 @@
+tags:: cllb
+date:: 20240325
+
+# 20240325-Analiz-Yaratici-Calisma-Egzersizi
+.
+- [[f/ndx]]
+	- rfr: pprv: [[20240323-Analiz-Yaratici-Calisma-Egzersizi]]
+	- rfr: video: 20240325-Analiz-Yaratici-Calisma-Egzersizi.mp4
+.
+# f/pnt
+.
+- Matris formu vs Liste formu
+  id:: ef406de6-fdb4-4b49-9e3e-77943581b124
+	- ![Fig01: Zoom: Matris vs Liste](...)
+	- İlk başta liste formunda sorular çıkartılmış.
+	- Sonra matris formunda.
+	- Matris formu, yeni fikirler üretmek için, daha verimli. Çok daha verimli.
+	- Neden?
+		- Burada bir konu başlığı var.
+		- Sonra bu konu başlığını merkeze alarak, yeni sorular çıkartıyoruz.
+	- Bir nevi merkezde bir yıldız var. Bu yıldızdan yayılan dallar var.
+		- Hatta bu dalları daha da alt dallara bölebiliriz.
+		- Bir konu başlığı etrafında yeni soru çeşitleri çıkartabiliriz.
+	- Liste formatı:
+		- ![Liste Formatı](https://images.collabry.org/scs20240325_172104.png)
+		- Bütün sorular hep aynı formda: "En iyi şu" "En iyi bu"
+		- Hep aynı formda soru üretmeye sizi yönlendiriyor.
+	- Matris formatı:
+		- ![Matris formatı](https://images.collabry.org/scs20240325_172156.png)
+		- Burada yeni soru türleri bulmaya mecbursunuz.
+		- Matris sizi ona yönlendiriyor.
+	- Aslında yaptığımız şey bir dallandırma. Bir merkezimiz var. O merkezden çıkan dallar var.
+		- ![Yıldız ve Ağaç Metaforu](https://images.collabry.org/scs20240325_172656.png)
+		- Merkezdeki yıldızı, konu başlığına benzetelim.
+		- Yıldızın etrafındaki dalları ise, sorulara benzetelim.
+		- Bu şekilde yaklaşınca, bir konu başlığı etrafında çok sayıda soruyu kolayca çıkartabiliriz.
+		- Hatta daha da iyisini yapabiliriz.
+		- ![Boyutlar ve Matrisler](https://images.collabry.org/scs20240325_173236.png)
+		- Liste, tek boyutlu
+		- Matris, iki boyutlu:
+			- 1. Boyut: Konu başlıkları
+			- 2. Boyut: Sorular
+		- Bunlardan daha ötesinde ne olabilir?
+		- Çok boyutlu bir yapı
+			- Bu da aslında baştaki ağaç formudur.
+		- ![3 boyutlu ağaç](https://images.collabry.org/scs20240325_173537.png)
+			- 1. Boyut: Konu başlıkları
+			- 2. Boyut: Bir soru başlığı
+			- 3. Boyut: Bir soru başlığının alt soruları
+		- Örnek:
+			- Bir konuyu tarif etme şeklim:
+				- Not: Benim kavramları nasıl tarif veya tanımladığıma bakın. Benzer şekilde yapmaya çalışın. || ((f0c5ff1a-d2ed-4251-b6f0-679e51984398))
+			- 1. Boyut: Konu başlığı
+				- Örnek: Futbol takımı
+			- 2. Boyut: Bununla ilgili bir soru başlığı
+				- Örnek: Faul yapma
+			- 3. Boyut: Bu soru başlığının bir alt sorusu:
+				- Örnek: En çok faul yapan
+				- Örnek: En şık, zarif faul yapan
+				- Örnek: En çok faul yaptığı halde bundan cezasız yırtan
+		- q: En çok faul yapmak, objektif bir veri. Bunun sıralaması olur mu?
+			- a01: Belki şöyle yaparız: "Size göre en çok faul yapan kimdir" gibi sorabiliriz.
+			- a02: Yeni bir uygulama varyantı yapabiliriz. niyi5 değil, başka bir uygulama olacak.
+				- Buradaki mantık şöyle işleyecek.
+				- İnsanlara bu tarz sorular soracağız. 
+				- İnsanlar yanıt verecek.
+				- Sonra da bunları objektif gerçeklerle kıyaslayacağız.
+		- Not: Bu şekilde yaklaşmanın faydası ne?
+			- Daha fazla çeşitlendiriyoruz.
+			- Öbür türlü yeni sorular, fikirler bulmakta zorlanırız. Tıkanırız.
+			- Bu şekilde yaklaşırsak, çok daha az enerjiyle çok daha yaratıcı olursunuz.
+		- Not: Buradaki yaklaşımımızdaki örüntüyü görün.
+			- Bu örüntüyü birçok farklı problemde uygulayabilirsiniz.
+			- Bazen bir örüntüyü görürsünüz, ama bunu başkasına kolayca tarif edemezsiniz.
+			- Bunun sebebi, örüntülere net isimler vermeyişimizdir.
+			- O yüzden mümkün olduğunca, örüntülere isim vermeye çalışalım.
+			- Bunun için de mecazlardan yararlanalım.
+	- Matris formatını farklı bir uygulama şekli:
+		- ![Soru tipleri](https://images.collabry.org/scs20240325_174408.png)
+		- Kolon başlıkları, standart soru tiplerini ifade etsin:
+			- Örnek: En çok, en iyi, en sempatik gibi.
+		- Her konu başlığı için, bu soru tipinde hangi soruyu üretebilirim diye kendimize soralım. 
+		- Ve o soruyu ilgili hücreye not edelim.
+		- Aynı soru kalıbını birçok konu başlığına kolayca uyarlayabiliriz.
+	- Bir süre sonra bu kalıpları, yapay zekaya da ürettirebilirsiniz.
+		- Yapay zekayı eğitirsiniz. Bak benim elimde böyle bir girdi veri var.
+		- Bunu şu formatta istiyorum.
+		- Bana bunları güzel bir kombine et.
+	- Sıfatların negatifini almak.
+		- Tüm sorduğumuz soruları negatif üzerinden de sorabiliriz.
+	- Not: Bu örüntüyü biraz daha inceleyelim. 
+		- Matris yapısını yani.
+		- Not: Size burada bir sürü farklı yaklaşımlar gösteriyorum.
+			- Dikkat ederseniz, yaklaşımların çoğu birbirinden türüyor.
+			- Nasıl ki, ürettiğimiz fikirleri birbirinden türetiyorsak, yaklaşımları da birbirinden türetiyoruz.
+			- Size daha önce ilkokuldaki matematik öğretmenimden bahsetmiştim.
+			- O öğretmen bize şöyle bir problemlere yaklaşım şekli öğretmişti.
+			- Bir problem verirdi bize. Bizden o probleme kendi tarzımızda bir çözüm yolu üretmemizi isterdi.
+			- Her farklı yola değer verirdi. 
+			- Alacağımız ders şu: Başkasının çizdiği bir yoldan güzeldir. 
+			- Ama kendi yolumuzu kendimiz icat etmemiz, türetmemiz bu daha da güzeldir.
+			- Sadece fikir üretmekle kalmayın, yeni yaklaşım şekilleri de üretin.
+		- ![Fig03: Futbol Takımı Kavramları](https://images.collabry.org/scs20240325_175929.png)
+		- Bu kavramların her biri için alt sorular oluşturalım:
+		- ![Futbol takımı kavramlarının alt soruları](https://images.collabry.org/scs20240325_180420.png)
+		- Aynı yolu, farklı bir konu başlığı için uygulayalım: Seyahat rotası
+		- ![Seyahat rotası kavramları: özgürlük](https://images.collabry.org/scs20240325_180634.png)
+		- Özgürlük deyip hemen geçmeyin.
+			- Kendinize bu ne anlama geliyor diye sorun.
+			- Ben istediğim kadar rotayı uzatabiliyor muyum?
+				- Rotanın olabildiğince uzaması.
+			- Rotadaki şehirlerde istediğim kadar kalabiliyor muyum?
+			- İstediğim gibi farklı araçlarla dolaşabiliyor muyum?
+		- ![Fig04: Seyahat rotası kavramları](https://images.collabry.org/scs20240325_181112.png)
+		- Bunları temel alıp, yeni sorular üreteceğiz:
+		- ![Seyahat rotası soruları](https://images.collabry.org/scs20240325_181651.png)
+- Retrospektif:
+  id:: 3fe93fa1-6069-473d-bece-90a3696e0ef8
+	- 1. Önce liste formunu ele aldık.
+	- 2. Sonra listelere ikinci boyut ekledik. Matris formunu ele aldık.
+	- 3. Sonra matrislere de bir boyut daha ekledik. Çok boyutlu matris veya ağaç oluşturduk.
+- Elimizdeki problemler || ((5cf05916-e720-4e7f-ad3e-17bebae419f5))
+	- Figma ile ilgili sorular çıkartmak +
+	- Kategori soruları listesi oluşturmak +
+	- Kullanıcı deneyimi ile ilgili varyantlar üretmek ~
+	- Uygulamanın dashboard tarafıyla ilgili yeni fikirler üretmek ~
+	- Uygulamayla ilgili yeni ihtiyaç fikirleri geliştirmek +
+	- Topluluk oluşturmak için içerik fikirleri üretmek +
+- Şimdi ne yapabiliriz?
+  id:: 5cf5298d-810d-4431-b790-e3f8e99e587c
+	- a01: Siz bir şeyler yaparsınız, onların birlikte üzerinden geçip genişletebiliriz.
+	- a02: Birlikte doğaçlama fikir üretebiliriz. Bu yaklaşımları kullanarak fikir üretmenize yardımcı olabilirim.
+	- a03: Yeni fikir üretmeye ara verip, şu ana kadarki notlarımızı, kaynakları tarayıp, onları biraz düzenleyebiliriz.
+		- a03a: Literatür taraması, internet taraması yapabiliriz. 
+	- a04: Genel büyük resmi hatırlayabiliriz. Amacımız neydi? Ona yönelik önceliklendirme yaparız.
+- Büyük resmi hatırlayalım
+  id:: fc317cfb-46de-4cd3-8abd-7c434ce8763f
+	- Biz ne yapıyoruz?
+	- Biz kıyaslamalara dayalı bir uygulama geliştiriyoruz.
+	- İnsanlara sorular soracağız.
+	- İnsanlar yanıt verecek.
+	- Bu yanıtları toparlayıp, insanların tercih sıralamalarını çıkartacağız.
+	- Bununla ilgili çok sayıda farklı uygulama çıkartacağız.
+		- Bir tanesi, 5'erli liste sıralaması olacak.
+		- Öbürü ikişerli kıyaslama olacak.
+		- Birisi, sadece sinema sektörüne yönelik olacak.
+	- Bunları çıkartacağız sırayla
+	- PH'dan lansman yapacağız.
+	- Sonra insanların tepkilerini inceleyeceğiz.
+		- En çok traction (ilgi gören) yakalayan uygulamalara odaklanacağız.
+	- Başka bir deyişle, aslında şu anda deney yapıyoruz.
+		- Hangi uygulama fikirlerini gerçekleştirmeliyiz, onun için deney yapmaktayız.
+	- Mantığımız şu: İnovasyon hep normalde insanların akıllarından çıkan fikirlerle yapılıyor.
+		- Fakat bu şekilde yapınca, çoğu zaman başarısızlıkla sonuçlanıyor.
+		- Çünkü insanların ne istediğini tam olarak öngöremiyoruz.
+		- Bu yüzden, deneysel bir süreç uyguluyoruz ki, biz yeni bir şey yapalım. İnsanlar ona geri bildirim versin. Tutacak gibi görünüyorsa, oradan ilerleyelim. Kaynaklarımızı tamamen oraya odaklayalım.
+	- Bunu yaparken de, içerik pazarlaması, dijital pazarlama çok kritik bir ayak.
+		- Çünkü ürettiğimiz uygulamaları yeterince büyük bir kitleye sunabilmeliyiz ki, alacağımız geri bildirimler gerçekçi olsun.
+	- Bu yüzden de, aslında iki amacımız var:
+		- Hem insanların neye ihtiyacı olduğunu keşfetmek.
+		- Hem de bu insanlara erişebilmek. Bu insanlara ihtiyaç olduğunda ulaşabilmek.
+	- İlk amaç için: Olabildiğince çok ve farklı uygulama fikirleri geliştirmeye çalışıyoruz.
+		- Hangi ihtiyaçları karşılayabiliriz?
+		- Bu ihtiyaçları farklı şekillerde nasıl karşılayabiliriz?
+		- Kullanıcı deneyimini nasıl ayarlayabiliriz?
+	- İkinci amaç için: Olabildiğince çok ve farklı içerik fikirleri geliştiriyoruz.
+		- Hangi web sayfası içeriklerini oluşturmalıyız?
+		- İnsanlara hangi soruları sormalıyız?
+	- Yeni fikir üretmek:
+		- Katma değeri en yüksek çalışmalardır.
+		- Dolayısıyla, burada verimliliğimizi yükseltecek her şey bize çok fayda sağlayacaktır.
+		- Steve Jobs'un veya Elon Musk'ın yaptığı şeyi yapmak istiyoruz.
+		- Mesela, para değil. Mesele doğru fikri üretebilmek.
+		- Apple, çok büyük bir firma değildi eskiden. Ama o fikir ondan çıktı.
+		- O dönemde, Apple telefon firması bile değildi.
+		- Blackberry, Nokia gibi büyük telefon firmalarının aklına gelmeyen şeyi yaptı.
+		- Demek ki, doğru fikri (problemi) bulmak, bir fikri çok iyi icra etmekten daha önemli.
+		- Fakat doğru problemi bulmak kolay bir iş değil.
+		- iphone ortaya çıktıktan sonra, herkes bunun doğru fikir olduğunu biliyor ama, iphone yokken kimsenin aklına gelmiyordu böyle bir şey.
+		- Yeni ve orjinal fikir üretmenin yolu, çok ama çok sayıda fikir üretmekten geçiyor.
+		- Edison: Çok sayıda deney yaparak, ampulü icat ediyor.
+		- Her bir deney, aslında yeni bir fikir.
+		- Pixar: Bir çizgi film yaparken, 10 bin tane fikir üretiyormuş. Bütün bu fikirlerden en güzel olanları bize son sinema filminde sunuyor.
+		- O yüzden, biz de çok sayıda ve birbirinden farklı olan fikir üretmeliyiz.
+			- Bunlardan bir kısmını alacağız. Bir kısmını uygulayacağız. Bir kısmını araştıracağız.
+	- Kişisel motivasyon:
+		- İlk başlarda çok zorlanabilirsiniz.
+		- Çünkü bizim eğitim sistemimiz, bizi orjinal ve farklı fikirler üretmek için değil, rutin, kalıp prosedürleri takip etmek bizi eğitmiştir.
+		- Bilgi ezberlemek öndedir. Testleri geçmek. Beklentileri karşılamak.
+		- Hepimizde bir miktar eğitim deformasyonu var.
+		- Bu ön koşullanmalarımızın farkında olmalıyız ki, onların ötesine geçebilelim.
+		- Bu süreç bizi biraz yoracak.
+		- Bu sizi yıldırmasın. 
+		- Zorlandığınızdan dolayı, kendinizi yetersiz, beceriksiz hissetmeyin.
+		- Nasıl ki bir bebek, yürümeye başlamadan önce yüzlerce kez düşüyor. Siz de bu düşme sürecinin bir parçası olarak düşünün bu yaşayacağınız zorlukları.
+		- Bir süre sonra alışacaksınız.
+		- Ve gerçekten çok pratik, kolay yapabilir hale geleceksiniz.
+		- O zaman her şey çok daha zevkli olacak.
+		- Her şey ustalık kazandıkça, insana mutluluk vermeye başlar.
+		- Bunu da bir sanat olarak düşünün. Bu sanatta ustalaştıkça, çok daha severek, içkin bir motivasyonla bunu yapar hale geleceğiz.
+

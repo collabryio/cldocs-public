@@ -1,0 +1,194 @@
+tags:: cllb
+date:: 20240316
+
+# 20240316-Analiz-Yaratici-Calisma-Egzersizi
+.
+- [[f/ndx]]
+	- rfr: pprv: [[20240315-Analiz-Yaratici-Calisma-Egzersizi]]
+	- rfr: video: 20240316-Analiz-Yaratici-Calisma-Egzersizi.mp4
+.
+# f/pnt
+.
+- Tekrar yapalım:
+	- Özet 20240314 || ((6d001aeb-97d8-413a-9a8a-6414c558f69d))
+		- Burada 2. adımda şunu demiştik:
+			- 2. Problem konusunu (dropdown) resim olarak önümüze aldık ve ona odaklandık.
+		- Neden problem konusunu (problem domain) resim olarak önümüze alıyoruz ve koyuyoruz? #f/stnd
+		  id:: 984cae5d-7439-468d-ab85-f073a701ad48
+			- Bir problemi çözmek istiyorsak, zihnimiz bir yere odaklanmalı.
+			- Resmi önümüze koymak, hikayeyi okumak, zihnimizde bir senaryoyu hayal etmek gibi yöntemler var.
+			- Bu yöntemler, problemin zihninde canlanmasını sağlıyor.
+			- Zihnini problem üzerine çalışmaya hazırlıyor. Bir nevi spor yapmadan önce ısınma egzersizleri gibi.
+			- Arada zihnin dağılıyor, sonra o resme, hikayeye bakıyorsun. Tekrar zihnini kuruyorsun.
+		- O gün yaptığımız çalışma, çağrışımlar üzerinden zihin haritalamasıyla fikir üretmekti.
+- Şimdi çağrışımları değil, farklı bir yöntemi kullanalım.
+	- Daha böyle hızlı ve seri üretim yapacağız.
+	- Yine en başta problem alanını (problem domain) gözümüzün önüne getirelim:
+		- Figma ekranlarını
+		- Mevcut soru listemizi
+	- Not: Terminolojiye hakim olmak çok önemli.
+		- İnsan dille, kelimelerle düşünür. Dolayısıyla eğer aklınızdaki düşünceyi ifade edecek kelimeleri bulamazsanız, aslında düşünemezsiniz. Düşünme süreciniz bloke olur.
+		- Bazen aklınıza bir fikir gelir. Onu dile getirmeye çalışırsınız. Ama anlatamazsınız. 
+		- Karşıdaki kişi sizi yanlış veya eksik anlar.
+		- O zaman, önce ifade gücünüzü iyileştirmeye odaklanmalısınız.
+		- Kelimeleri doğru zihninizde tanımlamış olmalısınız.
+		- Yukarıda "problem alanı" diye bir tabir kullandım.
+		- Eğer bu tabiri kullandığımda, sizin aklınıza "Figma ekranları" ve "mevcut soru listesi" gelmediyse, o zaman bu tabir, bizim aramızda iletişim kurmamızda işe yaramamış demektir.
+		- Eğer bu tabiri duyduğunuzda, bunun farkına varmadıysanız, benim o cümledeki maksadımı tam anlayamazsınız.
+			- Bu durumda, o tabiri siz kullanamazsınız, çünkü o kelimenin anlamının farkında değilsinizdir.
+		- Bu yüzden, şuna çok dikkat etmelisiniz:
+			- Bir yöntemi veya sistemi birisinden öğrenirken, o kişinin kullandığı her bir kelimenin tam olarak ne anlama geldiği, aklında çok net olmalı.
+			- Velev ki, değil. Mesela "problem alanı" kelimesini, sen kafanda net bir şekilde tanımlayamadın.
+			- O zaman, burada bu kelimeyi anlamadığının, farkına varman lazım.
+			- Farkına varmak için özel çabalamalısın.
+			- Ve hemen bunun anlamını sormalısın.
+		- Bazen karmaşık bir olguyu tam ifade eden bir kelime veya söz öbeği bulunamayabilir.
+			- Bu çok normal.
+			- Çünkü yeni alanlarda çalışıyoruz. 
+			- Dolayısıyla sık sık yeni kelime ve ifade üretmemiz gerekiyor.
+			- Buna da alışmamız lazım.
+			- Yeni kelime veya ifade uyduracaksın bu durumda.
+	- Seri ve hızlı üretim yapacağız bugün.
+		- Bir teknik var.
+		- Mevcut sorularımız hep birbirine benziyor. 
+			![Dropdown](https://images.collabry.org/scs20240314_120935.png)
+		- Dropdown resmini almışız. Onun her tarafını didiklemişiz.
+		- Bu sırada 5-6 soru oluşturmuşuz.
+		- Neden aynısını diğer komponentlere yapmayalım?
+	- Örnek: Soru ekleme ekranı:
+		- ![Soru ekleme ekranı](https://images.collabry.org/scs20240316_125902.png)
+		- Soru: "Sen de soru sor" butonunu sağ üst tarafa koymuşuz. Uygun mu?
+		- Soru: Butonun üstünde parmak izini göstermek, fayda sağlar mı? Kullanıcıya basması gerektiğini bildirmek açısından.
+		- Soru: Genel olarak, bu tarz butonları kırmızı gibi göz alıcı bir renkle vurgulamak doğru mu? Rengi seçerken, bizim kurumsal veya standart renk şablonumuzu mu kullanmalıyız? Yoksa başka bir dizayn kriterimiz mi olmalı?
+			- Mesela, bütün butonlar kırmızı olsun.
+			- Veya, bütün "submit" (bir formu göndermek) butonları kırmızı olsun, gibi.
+			- Not: Bu soru hemen başka bir çağrışım yaptı bana.
+				- Genel olarak, renk paletleri denilen bir kavram var, tasarımcıların kullandığı.
+				- Not: "Renk paleti" kavramından haberdar olmamı sağlayan şey, tasarım konusunda daha önce yaptığım okumalar, veya izlediğim videolar.
+					- Ancak eğer daha önce bu konularda bir araştırma ve okuma yapmadıysak, bu kavramdan bihaber olabilirdik.
+					- Eğer bu kavramdan bihaber olsaydık, o zaman bu çağrışım olmazdı ve yeni soruyu da soramazdık.
+					- Dolayısıyla, meraklı olacağız. Genel kültürümüzü artıracağız, her konuda. Ki böylece dünyamız genişleyecek, bir problemle uğraşırken, oradan beslenebileceğiz.
+		- Soru: Kurumsal veya uygulamaya has renk paleti olsun mu? Olacaksa, bunu nasıl belirleyelim?
+		- Şimdi bu son soruyu genelleştirelim.
+			- Nasıl ki, renk paletini uygulamaya has veya kurumsal olarak tanımlamak mümkün.
+			- O zaman, renk paleti dışındaki tüm dizayn tercihleri için de aynı şeyi yapabiliriz.
+			- Dizayn tercihlerimiz neler olabilir:
+				- Stil tercihleri
+					- Objelerin yuvarlaklığı. Köşeler dik mi olacak, yuvarlak mı?
+					- Gölgeli mi olacak, gölgesiz mi?
+					- Material dizayn gibi belli bir stil kullanacak mıyız?
+				- Not: Bunlar stil tercihleri. Ama dizayn, stilin ötesindedir.
+					- Başka şeyler de var.
+				- Konumlandırma ve yerleştirme tercihleri:
+					- Butonlar yukarıda mı dursun, aşağıda mı?
+					- Navbar gibi navigasyon menüleri nereye konulsun? 
+				- Menüler içiçe açılsın mı?
+				- Popup pencereleri çıksın mı?
+				- Whitespace kullanımına dair kurallar
+					- Fonksiyonel açıdan az, görsel açıdan çok olsun. Buradaki denge ne olmalı?
+		- Soru: Kurumsal veya uygulamaya has dizayn ve kullanışlılık tercihleri tanımlamalı mıyız? Tanımlayacaksak nasıl yapmalıyız? Hazır dizayn tercih kılavuzu bulabilir miyiz? Tekerleği yeniden icat etmemek için.
+		- Soru: Kullanışlılık tercihlerimiz nasıl olmalı?
+			- Bir submit butonuna basıldıktan sonra, kullanıcıya bilgilendirme yapılmalı mı? Yapılacaksa nasıl yapılmalı?
+				- Örnek: "Sorunuz kaydedildi" gibi bir mesaj çıkabilir.
+				- Örnek: "Şu soru kaydedildi: <sorunun başlığı>".
+				- Bu mesaj görünüp otomatik kaybolabilir. (Fade away)
+				- Not: Fade away, ease-in, ease-out gibi grafik tasarım terimlerine hakim olmalıyız.
+					- Bunlar ezberimizde olmalı.
+					- Ne anlama geldikleri net olmalı.
+					- Bunları ifadelerimizde kullanmalıyız.
+		- Soru: Çok fazla animasyon kullanmak dikkat dağıtabilir. Oradaki dengeyi kurmak için bir kriter var mı? Nasıl doğru dengeyi ayarlayabiliriz? Ustaların tercihleri nasıl oluyor?
+		- Not: Genel olarak bir şeyin ayarı (dengesi) varsa, o ayarlamayla alakalı bir kriter olmalı. O kriteri soralım. O kriter nedir?
+		- Soru: Resimlerin arkasında frame olmalı mı? Rengi ne olmalı? Arka fonla kontrast olmalı mı? 
+		- Soru: Resimlerin arasındaki mesafe ne olmalı? Whitespace ile mi yapmalıyız mesafeyi?
+		- Soru: Resim başlığı, üstteki resme mi, alttakine mi bağlı? Bunu nasıl netleştirebiliriz? Mesafeyle mi, yoksa konumlandırmayla mı, ayraçla mı (separator)?
+		- Soru: Yanıtlanmış sorular burada görünmeli mi? Görünecekse, yanıtlanmış olduklarını vurgulayan bir görsel işaret olmalı mı, renklendirme gibi?
+		- Not: Nerelerde aksaklık çıkabilir, sorusunu soralım. Bu soruyu kendine sor. Bu soruyu kendine sorunca, bir sürü fikir aklına gelecektir.
+			- Ve her bir detay için bu soruyu tekrarla.
+			- Örnek: Resim başlıkları:
+				- Çok uzun olabilir. Kayma problemi olabilir.
+				- Karışabilir. Alttaki resim için mi, üstteki için mi belli olmayabilir.
+				- Not: Kendimizi ifade ederken, olabildiğince basit formlarda ifade edelim.
+					- Yani, kısa cümleler olsun. Cümleler olabildiğince örnek içersin. 
+					- Fakat soyut bir konuyu anlatıyorsan da, etrafını cami, efradını ağyar olsun. Söz: Maksadı olan her şeyi içersin, maksadı olmayan her şeyi dışlasın.
+		- Soru: Resim başlıklarındaki muhtemel aksaklıklar:
+			- Bunları nasıl çözebiliriz:
+			- Çok uzun olabilir. Kayma problemi olabilir.
+			- Karışabilir. Alttaki resim için mi, üstteki için mi belli olmayabilir.
+			- Çok uzun bir soru, anlaşılmayabilir. Uzun kelimeler için de aynı problem olabilir.
+			- Uzun sorular sığmaması durumunda, hover edince, hint çıkabilir.
+		- Soru: Resim imajlarındaki muhtemel aksaklıklar:
+			- Şu durumlarda ne yapmalı? Nasıl önlemeli?
+			- Arka fonla resimdeki renklerin karışması durumunda ne yapmalı? Renkler çok yakın olabilir.
+			- Tersi de olabilir. Aşırı kontrasttan dolayı bir tane resim çok öne çıkabilir.
+			- Resim çok ince detay içeriyordur, belli olmayabilir.
+			- Resimlerin kendi arasında renk uyumsuzluğu olabilir.
+			- Kaliteli resim kullanmak gerekir mi?
+			- Resim telif hakkı alınmamış olabilir. 
+			- Marka logolarında böyle bir marka zedelemesi gibi bir hukuki sorun çıkabilir mi?
+		- Soru: Soruların sıralaması nasıl olmalı? #f/nxt #gtd/gnd
+			- Sıralamada yapay zekadan nasıl yararlanırız?
+			- Aynı soruyu tekrar göstermek doğru olur mu?
+			- Not: Bu iki soru, kendi kişisel deneyimlerimden bildiğim iki problem.
+				- Twitter'dan ve Tiktok gibi mecralarda bu problemlerin ciddi fark yarattığını biliyorum.
+				- Dolayısıyla, yine genel kültür konusuna geleceğiz.
+				- Her şeyle ilgilenelim, teknoloji kapsamındaki.
+				- Boş vakitlerimizde, farklı araçları inceleyelim. Bunlarla ilgili youtube incelemelerine izleyelim.
+				- Bunlar üzerine kafa yoralım.
+				- Genel kültür, seni esas işini yaparken, problem çözerken besleyen kaynaktır.
+		- Soru: Ekranın bütünüyle ilgili muhtemel aksaklıklar:
+			- Çok fazla soru listelenebilir. Bu durumda, kullanıcının scroll etmesi zor olabilir.
+			- Kullanıcıya hitap eden önemli soruları nasıl fark ettirebiliriz?
+			- Sonsuz scroll mu olmalı, yoksa pagination mı olmalı?
+			- Sınırlı sayıda soru varken, twitter gibi sonsuz scroll özelliği koymak, doğru olur mu?
+		- Soru: Soruların iki kolon halinde hizalanması uygun mudur? Artısı ne eksisi ne olur?
+		- Soru: "Sen de soru sor" butonu soru listeleme ekranında mı olmalı? Yoksa alt menülerde mi?
+- Retrospektif: Ekranı detaylı inceleme ve soru üretme
+  id:: ad85b3a0-e083-441a-8440-ab0b5e26fc66
+	- 1. Bir ekran görüntüsü aldık (bizim problem alanımız). Önümüze koyduk. 
+	- 2. Bu problem alanının her bir detayına sırayla baktık. 
+	- 3. Her biriyle ilgili sorulabilecek ne incelik varsa, aklımıza geldiği sırayla çıkarttık.
+	- 4. Bunu yaparken, ara ara, bazı ortak soru kategorilerinden yararlandık:
+		- Bunlar birer örüntü:
+			- Muhtemel aksaklıklar
+			- Renk paleti tercihlerini genelleştirdik, tüm dizayn tercihlerine.
+			- Örneklendirme: Dizayn tercihleri tabirini, genişlettik, bir sürü örnek verdik.
+			- Denge veya ayar yapmak gereken sorulara: kriter konusunu ekledik. Kriter odaklı soruları ifade ettik.
+- Not: Örüntü ne demek?
+	- BT: Devam eden, birbiriyle etkileşimli...
+	- BT: Bir bütünü oluşturan küçük parçacıklar.
+	- MN: Bir maddeyi oluşturan parçacıklar atomlardır. O zaman atomlar örüntü mü olur?
+		- Not: Bu yaptığın tanımla çelişen bir örnek gösterdim. Demek ki, bu tanım doğru değil. Şimdi tekrar tanımlayalım.
+	- BT: Belli bir kurala göre, birbirini takip eden sayılar, şekiller, birimler gibi şeyler.
+	- MN: Birbirini takip eden sayılar: 2 4 6 8. Bu bir örüntü müdür?
+	- BT: Belli bir düzen içinde devam ettiği için örüntüdür.
+	- MN: 2 4 6 8 dizisi, belli bir kuralı takip ediyor mu?
+	- BT: Evet, ikişerli artarak gidiyor.
+	- MN: Evet. Demek ki, yukarıdaki tanım işe yarıyor. Ancak "tekrarlanan" ifadesini kullanabilirdin. Düzenli olarak tekrarlanan şeyler veya kalıplar.
+	- MN: Takip etmek deyince, sıralama anlaşılır. Fakat sıralama içermeyen, ama tekrar eden bazı şeyler, örüntü oluşturabilir. Örneğin, görsel şekillerden oluşan örüntüler. Bunlarda bir sıralama olmayabilir, ama tekrarlama içerir. 
+	- MN: Burada yaptığımız analiz: Efradını cami, etrafını ağyar, prensibine göre bir analiz. Yaptığımız tanımlama, o tanımlamadaki kurallara uyan tüm örnekleri içermeli, ona uymayan tüm örnekleri de dışlar.
+	- MN: Bunu da şöyle yapıyoruz: 
+		- Tanım yapıyorsun.
+		- O tanımın tanımladığı kümeye uygun örnekler çıkartıyorsun.
+		- O örnekler, tanımınla çelişmiyorsa, problem yok. Çelişiyorsa, tanımını düzeltmelisin.
+- Not: Örüntülerin farkında olmak neden önemli?
+	- Örüntülerin farkına varmak, ders almamızı sağlıyor.
+	- Yukarıda bir sürü soru çıkardık. Çok az zamanda, çok sayıda fikir ürettik.
+	- Bunu yapmamızı sağlayan şey, örüntüleri takip etmemizdi.
+	- Birkaç örüntü tespit ettik, soruları üretirken.
+	- Ben daha önce bu tarz problemler üzerine çok çalıştığım için, örüntüleri kolay fark ettim.
+	- Fakat şimdi sen bu işleri ilk defa yaparken, bu kadar hızlı gidemeyebilirsin.
+	- Ama olsun, her seferinde, örüntülerin farkına varmaya çalış. Burada bir örüntü var mı diye sor kendi kendine?
+	- Ancak bu soruyu sorarken, örüntü kavramının anlamı kafanda çok net olmalı. Tekrarlanan kalıp.
+	- Yani aslında şu soruyu soruyorsun kendi kendine: Ben bu fikirleri üretirken, bir tekrarlanan fikir örnekleri bulabilir miyim? Varsa, neye göre tekrarlanıyor?
+	- Bunu sorduğun vakit, örüntüyü fark edersin.
+	- Örüntüyü fark edince, o örüntüyü yeni fikirler üretmede kullanırsın. Tekrarlayarak.
+- Daha önceki oturumlarımızda yavaş gitmiştik.
+	- Bazı teknikleri detaylı çalışmıştık.
+	- Burada ise hızlı gittik. Çok sayıda fikir ürettik.
+	- Neden böyle yaptık?
+	- Çünkü yaratıcılık, çok sayıda ama gerçekten çok sayıda fikir üreterek gerçekleşir.
+	- Çünkü ürettiğimiz yüzlerce fikirden belki sadece birkaç tanesi gerçekten büyük değer katacak fikirler olacak.
+	- Ama hangilerinin olacağını önceden bilemiyoruz.
+	- O yüzden, biz değerli olup olmamasına bakmadan, olabildiğince çok sayıda fikir üretmeye çalışıyoruz.
+	- Bunların hangisinin değerli olacağını, zamana bırakıyoruz.
+

@@ -1,0 +1,123 @@
+tags:: cllb
+date:: 20240313
+
+# 20240313-Analiz-Yaratici-Calisma-Egzersizi
+.
+- [[f/ndx]]
+	- rfr: video: 20240313-Analiz-Yaratici-Calisma-Egzersizi.mp4
+.
+# f/pnt
+.
+- Yaratıcılık: 
+	- Tanım: Yeni fikir geliştirmek
+	- Örnek:
+		- Bir problem
+			- Yeni çözüm önerileri getirmek.
+			- Veya doğrudan o problemi çözecek bir öneri getirmeniz şart değil. Nasıl çözeceğinize yönelik bir yaklaşım da bulabilirsiniz.
+			- Veya çözme tarafıyla uğraşmayabilirsiniz. Başka bir problem önerebilirsiniz.
+				- Belki de doğru problemi çözmüyoruzdur.
+				- Belki daha basit ve ihtiyacımızı karşılayacak başka bir problem var.
+	- Herhangi bir sanat veya meslek için, en elzem, kritik beceri, yaratıcılık.
+- Yaratıcı düşünme: Sınırları yıkmanızı, kırmanızı gerektirir.
+	- Bunu kasten yapmalısınız.
+	- Sürekli olarak gözlemlemelisiniz:
+		- Ben şu an hangi sınırlar dahilinde fikir üretiyorum?
+		- Sınırlarınızın farkına varın.
+		- Ve sonra onları yıkın. Kaldırın. Ve o sınırlar olmadan tekrar düşünün.
+- Bu yüzden çok kurallı bir süreci yok.
+	- Önce şunu yap, sonra bunu yap. Şeklinde basit bir sürece indirgeyemeyiz.
+	- Her problemde, her farklı zamanda, her farklı kişi, farklı bir yaklaşım uygulayabilir.
+	- Birisi yaklaşımdan başlar. Öbürü genel problemden başlar. Bir başkası teoriden başlar. Hepsi mümkün.
+	- Tek bir doğru yol yok.
+- Yaratıcılık ve zeka doğuştan sınırlanmış değildir.
+	- Yaratıcılık, birçok zaman zeka ile paraleldir.
+	- Doğuştan gelen bir kapasite var.
+	- Ama kendiniz de öğrenerek, egzersiz yaparak, zekanızı ciddi seviyede iyileştirebilirsiniz.
+	- "Ben yapamıyorum" duygusuna kendinizi kaptırmayın.
+- Böyle bir yetersizlik hissi duyduğunuzda, yardım isteyin.
+	- Engin, benden yardım isteyin.
+	- Hepiniz yardım istemekten çok çekiniyorsunuz.
+	- Bu çekingenliğinizi aşmaya çalışın.
+	- Yardım istemek ayıp değil. Utanılacak bir şey. Bize bir yük değil.
+	- Bizim yönetici olarak görevimiz, ekip üyelerinin performansını artırmaktır.
+- Yardım isteme konusunda:
+	- Whatsapptan mesaj yazın.
+	- Olmadı diyelim ki, mesajı yanıtlamadıysak, telefon açın.
+	- Israrcı olmaktan çekinmeyin.
+		- Ne kadar çok soru sorarsanız, kendinizi o kadar çok geliştirirsiniz.
+		- Bize de o kadar çok fayda sağlarsınız.
+		- Ben, çok soru sormanızı, pozitif bir performans ölçüsü olarak değerlendiriyorum.
+	- Sorularınızı yazılı olarak ifade etmeye çalışın.
+		- Yazı yazma becerilerinizi sürekli iyileştirmeye bakın.
+- Aşırı kaygı yaratıcılığı bloke eder.
+	- Fakat kaygısız yaşamak, üretken olmak imkansızdır.
+	- Varoluşsal bir ikilemdeyiz.
+		- Her insan, Einstein da, Elon Musk da bu sizin yaşadığınız üretme kaygılarının benzerlerini yaşar.
+		- Fakat çok üretken insanlarla, vasat üretken insanların arasındaki fark nedir?
+		- Çok üretken insanlar, sizden bizden daha rahat, kaygısız insanlar değil.
+		- Onların farkı şu: Onlar kaygıyla birlikte yaşamaya alışmışlar, kabullenmişler.
+	- Kaygılarınızla, korkularınızla yüzleşin.
+		- Yüzleşirseniz, onları yavaş yavaş aşacağınızı görürsünüz.
+		- Ama hiçbir zaman yok olmayacak.
+		- Ne kadar çok kaygılarınıza rağmen onlarla yüzleşir ve üretmeye devam ederseniz, zaman içinde özgüveniniz, cesaretiniz artacaktır.
+		- O zaman kaygılansanız bile, daha tahammül edilebilir seviyelere düşecek kaygı seviyeniz.
+		- Buna karşılık, üretmekten aldığınız tatmin duygusu artacaktır.
+	- Yaratıcı tatmin duygusu, tüm büyük sanatçıların, bilim insanlarının, mucitlerin en büyük motivasyonudur.
+		- Çok insanı mutlu eden bir şeydir bu duygu.
+		- Bu duyguyu kazanmak için, başlarda çok fazla zorlanmaya hazır olmalısınız.
+	- Kendinizi yürümeyi henüz bilmeyen bir bebek gibi düşünün.
+		- Başlarda başka insanların çok rahat yaptığı yürüme faaliyeti, sizin için ciddi bir engel.
+		- Çok defa düşeceksiniz. Başınız, oranız buranız ağrıyacak.
+		- Ama bir süre sonra yürümeyi öğreneceksiniz.
+		- Yaratıcı üretkenlik böyle bir şey.
+		- Bu düşmeden olmuyor. O acıları çekeceksiniz illa ki.
+	- Buna karşı kendinize tolerans gösterin. Kendinize acımasız davranmayın.
+		- İnsanın en büyük düşmanı, kendi kendisidir.
+		- Sizi, kendinizden daha ağır yargılayan, eleştiren kimse yoktur.
+		- O yüzden başarısızlık yaşadığınızda, tıkandığınızda, kendinize hoşgörü gösterin.
+		- Yapabildiğiniz her neyse, onu bir başarı olarak kabul edin, kendi adınıza.
+		- Burada hiçbir zaman asıl motivasyon faktörünüz, dışsal bir faktör olmasın.
+		- Dolayısıyla, ne para, ne kariyer, ne müdürlerinizin takdiri, ne müşterinin takdiri, hiçbiri asıl motivasyonunuz olmasın.
+	- Asıl motivasyonunuz, kendi kendinizi geliştirme arzusu olsun.
+		- Kendinizle rekabet edin. En başta kendi kendinizi takdir edin. Kendi takdirinizle, motive olmaya çalışın.
+		- Ben de yöneticiniz olarak, sizin başarılarınızı takdir etmeye çalışacağım. Ama bu asıl motivasyonunuz olmasın.
+		- Ben sizin çıktılarınızı yetersiz görsem bile, siz kendi kendinizi takdir ederek, motivasyonunuzu korumaya çalışın.
+		- Sizi ileriye götürecek enerji, sadece sizin kendi içinizden gelecek ve beslenecek enerjidir.
+	- Aşırı kaygıya düşerseniz, zihinsel üretkenliğiniz bloke olur.
+		- Zihinsel yetenekleriniz bloke olduğunda, doğru fikirleri üretemezsiniz.
+		- Doğru fikirleri geliştiremediğiniz için de, problemleri çözemezsiniz.
+		- Problemi çözemediğiniz için, kendinizi kötü hissedersiniz, öz güveninizi kaybedebilirsiniz. Bu da ekstra kaygılanmanıza neden olur.
+		- Dolayısıyla, aşırı kaygı bir kısır döngü üretir.
+	- Bu kısır döngüye girdiğinizi fark ettiğinizde, durmalısınız.
+		- Önce kendi psikolojinizi tedavi etmeye çalışın.
+	- Bu kısır döngüyü kıracak çözümler bulmaya çalışın.
+		- Yardım istemek
+		- Prototip üretmek
+		- Taslak bir şeyler yapmak.
+		- Kendinizi teselli etmek.
+		- Çözüm yaklaşımlarını da kendinizi gözlemleyerek kendinize göre geliştirin.
+	- Kendinize yatırım yapın. Nasıl ki, sağlığınız için spor yapıyor, beslenmenize dikkat ediyorsunuz. 
+		- Ruh sağlığınız ve zeka sağlığınız için de yatırım yapmalısınız.
+		- Bu da bunları ciddiye almakla ve doğru yöntemleri izlemekle olur.
+		- Spor ve beslenme konusunda, doktorları ve uzmanları dinliyorsunuz. Çünkü bunun bir bilimi var.
+		- Aynı şekilde, ruh sağlığı ve zeka konusunda da bir bilim var. Uzmanlar var. Bunları öğrenmeye vakit ayırın.
+- Kaygılarınızın faydalarını tanıyın.
+	- "Kaygının Anlamı", Rollo May
+	- Yaratıcı süreçlerde kaygılanmak, işin doğasında var. Her zaman olacak. Hayatınızın sonuna kadar.
+	- Bundan kurtulmanın iki yolu var:
+	- 1. Yaratıcı işler yapmazsınız. Mekanik, tamamen tekrara dayalı işler yaparsınız.
+		- Bu şekilde kaygılardan kurtulabilirsiniz. Ama olduğunuz yerde durursunuz, zihinsel yetenekler açısından.
+	- 2. Kaygılarınızla yüzleşin ve kendinize inanın. İlerlemekten vazgeçmeyin.
+		- Bugünden yarına her şeyi çözmeniz şart değil.
+		- Şöyle düşünün: Şu an içinde bulunduğum durumdan, azıcık daha iyi bir duruma geçmek için minimum ne yapabilirim?
+		- Çok az bir ilerleme bile kaydetseniz, o bile büyük bir değerdir. Buna kıymet verin.
+		- Onu yapın.
+	- Bir nevi kendinizi savaşçı gibi düşünün.
+		- Savaşta, ölmek yaralanmak var. Ölüm ve yaralanma korkusu yaşamamanız söz konusu değil.
+		- O korkuyu yaşayacaksınız. Ama cesur bir savaşçı ne yapar? Cesur bir savaşçı, korkusuz bir insan değildir.
+		- Cesur savaşçıyı cesur yapan şey, korkmasına rağmen, mücadele etmesidir.
+		- Neden mücadele eder? Çünkü savaştan kaçarsa, çok daha büyük kayıplarının olacağını düşünür.
+	- Kaygılarınızın faydası şu: Kaygılar insana üretme enerjisi sağlar.
+		- Bütün büyük sanatçılar, mucitler, insanlar, kaygılarının sebep olduğu enerjiyle motive olurlar.
+	- Kaygılarınızı bir enerji kaynağı olarak kullanın. Onlardan aldığınız enerjiyle, büyük işler yapmaya girişin.
+

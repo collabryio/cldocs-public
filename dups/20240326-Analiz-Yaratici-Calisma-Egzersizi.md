@@ -1,0 +1,172 @@
+tags:: cllb
+date:: 20240326
+
+# 20240326-Analiz-Yaratici-Calisma-Egzersizi
+.
+- [[f/ndx]]
+	- rfr: pprv: [[20240325-Analiz-Yaratici-Calisma-Egzersizi]]
+	- rfr: video: 20240326-Analiz-Yaratici-Calisma-Egzersizi.mp4
+  - Not: Farklı kitaplardan okuduğunuz fikirleri, her yerde uygulamaya çalışın. || ((8263d88d-d2af-48b8-9f59-784235a35081))
+.
+# f/pnt
+.
+- Şimdi ne yapabiliriz? || ((5cf5298d-810d-4431-b790-e3f8e99e587c))
+	- Şimdi siz fikirler üretin. Benim daha önce bulunduğum rolü üstlenin. 
+	- Bunu yaparken yöntemleri kullanın.
+	- Ben de size yardımcı olacağım.
+- İlk başta şu ana kadar konuştuğumuz tüm yöntemleri bir toparlayalım.
+- Dropdown sorularını çıkarma: Ne yaptık? || ((dbafcf49-f6b4-441b-83ac-0bda1c3197c8))
+	- 1. Problem tasvirini önümüze koyduk: Dropdown resmi
+	- 2. Başta basit bir uygun mudur, sorusu sorduk.
+		- Bu bizim için bir başlangıç oldu.
+	- 3. Sonra bunu detaylandırmaya başladık. Uygunlukla ilgili yeni özellikler tasvir etmeye başladık.
+	- 4. Hayalimizde canlandırdık, neler olabileceğini.
+		- Canlandırırken, hep farklı özelliklere bakmaya çalışıyoruz:
+			- İlk canlandırmada, hover etmeye baktık.
+			- Sonra rengine odaklandık.
+			- Sonra hareketine odaklandık.
+	- Bunları yaparken de asla fikirlerimizi yargılamıyoruz.
+		- rfr: Hareketli bir yazı tipi olması, bence mantıksız. || ((bc065935-0468-448b-bce8-c9b445b638be))
+	- Merakımızı takip ediyoruz. Gerekirse farklı konulara girebiliriz.
+		- rfr: Benim zihnimde, şu an bir tür gıdıklanma oluşuyor. || ((a6df4a08-6d5b-4ff1-a8e4-7f1322ed7593))
+		- rfr: "Hareketli yazı tipi" fikrini temel alarak, çağrışımlarla merakımızın peşinden gidelim.  || ((da1aa579-be54-450b-912e-1b2012087387))
+			- Şimdi çağrışımları kullanarak, boş bir kanvas (kağıt) üzerinde zihin haritalaması yapalım. || ((3492f4a3-be4c-48bb-8564-8541d07c09d4))
+			- Burada başta amaçlamadığımız bambaşka bir fikir üretmiş olduk. || ((633fe1a0-146e-454e-8a69-d0e2916516c0))
+	- Özet 20240314 || ((6d001aeb-97d8-413a-9a8a-6414c558f69d))
+		- 8. Çağrışımlarla bambaşka uygulamanın bir ihtiyacına dair bir fikir ürettik. Onboarding ile ilgili. || ((320d060d-10c5-47af-ab32-312df58e62af))
+			- İlham ne zaman gelir, nereden gelir bilemeyiz.
+			- Bir fikir geldiği vakit, başka bir problem üzerine bile çalışıyor olsak, durup, onu kaydetmeliyiz.
+			- Belki ona vakit ayırmalıyız.
+	- Burada özetlemeyi yaparken ne yaptık zihinsel olarak? Retrospektif yapma egzersizi. || ((932fa50d-c98c-4149-aebb-9c584138ca9a))
+		- Retrospektif yapmanın kendisi de bir değer.
+		- Bu sayede kendimizi gözlemliyoruz.
+		- Bu işin mantığını daha iyi anlamanızı sağlar. Buna vakit ayırmaktan hiçbir zaman kaçınmayın.
+		- Çok sayıda çıktı üretmeye çok fazla odaklanıp, kendinizi kaybetmeyin işin içinde.
+			- Bir bakın kendinize. Ne yapıyorum diye sorun.
+			- Merakınızın peşinden gidin.
+			- Kendinize güvenin. Sürekli bir çıktı üretmeniz şart değil.
+			- Ezberden ilerlemeyin.
+			- Kendi duygularınızı ve akıl yürütme şeklinizi takip edin.
+				- Bunları not edin. Günlük tutun.
+				- Yazarak düşünmek, düşünme sürecini yavaşlatır.
+				- O yavaşlama sayesinde, daha derin bir anlayış geliştirirsiniz.
+	- rfr: Çıpa etkisi: Daha önce ürettiğimiz fikirler, "anchoring" (çıpalama) etkisi uygular zihnimizde. || ((1fbc6a67-5328-4cdb-b8c0-d244dbea43e8))
+	- Sorman gereken soruların bir çoğu, "değil mi?" formatında olmalı. || ((93d047d0-da09-43d8-8829-e51da7b2a12c))
+	- Bazı sorular, tüm konular için genelleştirilebilir. || ((e1f1faff-1251-4e33-b065-b0b902ee88f9))
+	- Soruları detaylandırmanın bir faydası: Farkındalığın artar. || ((0a3f575f-3dd3-4b71-842e-c42e066dbf24))
+	- Arayüz tasarımında yerleşim şekliyle ilgili, nasıl ve neden hangi yerleşimi yapmalıyız? Bu konuda hiç araştırma yaptın mı? || ((3953cb4f-f9ec-4efa-aa5e-1b7f18ef1f4c))
+	- q: Örnek aldığınız fikir insanları?
+		- Christopher Alexander: Architecture Patterns
+		- Design Thinking
+			- Tom Kelley, David Kelley
+			- Herbert Simon
+		- SmashingMagazine: İnternet blogu
+		- OReilly'nin UX kitapları
+		- Joe Natoli
+		- Steve Krug
+		- The Mom Test, Fitzpatrick
+		- Writing That Works How to Communicate Effectively In Business (Kenneth Roman, Joel Raphaelson) (Z-Library).epub
+	- Özet: Soru fikirleri üretme || ((80b11e38-70f6-4303-971d-3d38c65cf568))
+		- 1. Uygunluk -> kriter
+		- 2. Bağlamı anlatalım
+		- 3. Karşıdaki kişiye yük vermeyelim.
+	- Neden problem konusunu resim olarak önümüze alıyoruz ve koyuyoruz? || ((984cae5d-7439-468d-ab85-f073a701ad48))
+		- Zihinde canlandırma
+		- Zihni alıştırma
+	- Retrospektif: Ekranı detaylı inceleme ve soru üretme || ((ad85b3a0-e083-441a-8440-ab0b5e26fc66))
+		- 1. Ekranı önümüze koyduk.
+		- 2. Detaylarına odaklandık
+		- 3. Tüm incelikleri çıkarttık
+		- 4. Ortak soru kategorileri:
+			- Muhtemel aksaklık
+			- Dizayn tercihleri
+			- Kriter
+	- Retrospektif || ((6919ae8b-2c93-434b-87a3-221552921581))
+		- Seçenekler arasında tercihte bulunma yaklaşımı || ((f7ae2849-4be9-4091-a878-b989900caf24))
+			- Yaklaşımları/çözüm seçeneklerini uygulamadan önce, hayalimizde canlandırıyoruz.
+				- Kritik nokta bu.
+			- Eksik bilginiz olduğu bir alanda bir problemi çözmek. O problemi çözme yaklaşımı geliştirmek.
+				- rfr: [[20230814-Problem-Cozme-Becerilerini-Gelistirme]]
+				- Bu çok kritik bir beceri.
+				- Elinizde o problemi çözecek yeterli bilgi olmadığı halde, bir şey yapmamız gerekiyor.
+				- Tahmin yapmak, uydurmak, boşlukları doldurmak.
+				- Neden bunu yapıyoruz?
+				- Bir başlangıç noktası olsun diye.
+				- Hiç yoktan daha iyidir.
+				- Ondan sonra oradaki her bir fikri yavaş yavaş iyileştiriyoruz.
+		- Problem hikayesini tasvir edelim || ((9b5f46c3-8906-4ed2-9f0f-8dfdb1a2c218))
+			- Zihnimizde problem uzayını canlandırmamızı sağlayan herhangi bir şey olabilir.
+				- Bir resim, bir use case senaryosu veya doğrudan zihnindeki bir hayal.
+	- Tasvir etme:
+		- Ekranları tek tek dolaşalım ve bulgular çıkartalım || ((087c0670-5cf5-4fe3-ac84-ddd885f62c87))
+		- Amaç: Bir tasnif ağacı oluşturmak. || ((bf0e13f4-7a90-4027-92f7-b9379b99730a))
+	- Not: Farklı kitaplardan okuduğunuz fikirleri, her yerde uygulamaya çalışın.
+	  id:: 8263d88d-d2af-48b8-9f59-784235a35081
+		- Cockburn'ün kitabını sadece use case yazarken uygulamakla kalma.
+		- Oradaki fikirler başka hangi problem alanlarında uygulanabilir, bunları da sürekli düşünelim.
+		- Bütün bu yaklaşımların özümsenmesi, kendine ait olması, yeni yaklaşımlar türetmek, bunlar ancak böyle olur.
+		- Kendimizi bir fikir insanı olarak göreceğiz.
+		- Bizim en temel mesleğimiz, fikir üretmek.
+			- Bu fikirler analiz alanında olabilir, pazarlamada olabilir, yazılımda olabilir. Fark etmez. Fikir insanı için bir sınır yoktur.
+			- Çoğu insan kendini dar bir alana hapseder. Sanki bu konu başka konulardan kopuk gibi. Bu da insanların zihinsel gelişimini sınırlandırır.
+			- Ekipteki herkes kendisini bir mucit olarak görmeli. 
+	- Not: Genelleştirme || ((39d93134-e441-48e6-a4a0-a90eefd8740a))
+	- Taslak fonksiyonalite ağacı v02 || ((e7856f96-7ff0-4cb9-b5b2-2839c73b6e0d))
+	- Not: Problem çözerken, kaybolmamak işten değildir. || ((f7a83905-e2c8-470a-9c89-a2c287972166))
+		- Önce geçmiş seyrüseferimize (navigasyonumuza) bakacağız. || ((eaa73c41-067b-4099-8904-f07afa2320d6))
+		- Bazı şeyleri tekrar tekrar yapmanın bir zararı yok.
+			- Tekrarladıkça zihinsel modellerimiz daha iyi oturur.
+	- Gereksinim ağacını kullanarak, yeni ihtiyaç fikirleri üretelim || ((1d1b9e2f-5f30-4ebf-8320-73144e614a63))
+	- Not: İlk adımda ne yapmalıyız? Zihnimizi ısıtmalıyız. || ((56622fd7-8bec-4d36-9198-e8f2ba15f174))
+	- Önce farklı bir yaklaşımla tekrar deneyelim. || ((a800bb74-98ef-4b35-9f6d-1168e94ea8bd))
+	- Zihin haritası: Arama || ((a965620d-4f4f-48a9-b005-d339a03ba901))
+	- Retrospektif: Arama Fonksiyonu Zihin Haritalama || ((530f289e-3374-4d80-a0e2-6fdca07dfbef))
+	- Örüntüler: Farklı sorular sorma + Alışkanlıkları kırma || ((f16ce631-8f47-4c16-af45-76fe94b4578f))
+	- Bu sefer outline metin formatında zihin haritalaması yapmayı deneyelim. || ((0d1b587e-5993-4fae-99d1-f6e0971cdc86))
+	- Not: Şu an hafif bir kaygı hissediyorum kendi içimde. || ((1b12b2db-7853-4f7b-8154-d9f7d068f822))
+		- Hissettiğiniz kaygıları pozitif bir duygu olarak değerlendirin. || ((039d2693-e760-4149-a8a4-da04747a0b2f))
+	- Zihin haritası outline || ((e9b5d9e1-620d-4625-85fe-61adc9f4e399))
+		- Not: Fikirleri kısa kısa not almak da iyidir. || ((ef2ebbaa-f71e-4f64-8c50-fb7bdea59847))
+		- Not: Bir yerden fikir üretmem lazım. Nereden girebilirim? || ((2c77ef08-b7cd-450d-878a-ae962ab15f98))
+		- Bu çok mega örüntü: Tasnif yapma || ((c968dbf2-56e6-4b8c-83ab-fca67952ff33))
+		- Not: Problem tasvirini gözümün önüne getireceğim. || ((f83e15c2-95ac-4abe-b4da-6da3ac9b6c41))
+	- Retrospektif || ((b12c7ba3-a825-4e61-845e-219926e14b55))
+		- 1. Girdi sola, çıktı sağa
+		- 2. Temel soru: Ortaklıklar ve farklar?
+		- 3. Örüntü bulduk: Evren -> toplum -> birey
+		- 4. Detaylandırdık. Alt kategoriler
+		- 5. Değerlendirme: Faydalı olur mu?
+	- Böyle her muhtemel ağaç dalını bu kadar detaylı incelemeye de vaktimiz yok. || ((89a9dd65-debf-4021-b954-5f472fc71d6f))
+		- Daha önce hep bir detaya odaklanıp, oradan yeni fikirler üretiyorduk. || ((1f16e797-10ba-463e-b6d2-a5718eba6e56))
+		- Not: Tüm sanatlarda, bir eseri olgunlaştırma, sayısız revizyon yaparak olur. || ((f4d73ef1-4549-4842-b6b8-cc22f3f9e24c))
+	- Retrospektif: Şu ana kadar kullandığımız yollar || ((ba6605a5-aba3-4958-9a65-90a2b84569e0))
+		- Not: Farklı bir yaklaşım bulmamız için de, mevcut yaklaşımımızı tanımlayabiliyor olmalıyız. || ((96099095-d034-4f81-afc7-ca1b44838ad5))
+		- Örnek: Ana iskelet yaklaşımını nasıl farklılaştırabiliriz? || ((dc14c5c2-296d-4c94-adc6-5bc37c066248))
+	- Retrospektif: Farklı yaklaşımların kıyaslaması || ((bca9dd96-0544-4fe3-9fd8-fb4895fc7e00))
+		- Tüm bu farklı yaklaşımlar, bizim problem uzayına dair yeni keşifler yapmamızı sağladı. || ((12f8cd0f-ac78-4bc2-add1-7193439f1aea))
+	- Topluluk oluşturmak için içerik fikirleri üretmek || ((a9c50aa9-c589-4ca1-9d69-cbe01ed57f55))
+		- İçerik pazarlaması (Content marketing) || ((11577602-8e56-434a-ba13-a21970489f97))
+		- İçerik fikirleri taraması - Brain dumping 20240323 || ((8e0d0893-286b-47a0-9cc5-af3400b31774))
+	- Not: Konuştuğumuz bütün problemlerle ilgili sürekli düşünüyor olmamız lazım.
+		- Bir şeyle uğraşırken, bunun ilişkisi ne olur bizim elimizdeki problemlerle.
+		- Bilinçaltımız düşünmeye devam etmeli.
+	- Amacımız neydi? Hedef kitlemizdeki hitap eden içerikler üretmek. || ((207428c2-240f-4c41-bde6-6fcb8a8d0f51))
+		- Not: Benim kavramları nasıl tarif veya tanımladığıma bakın. Benzer şekilde yapmaya çalışın. || ((f0c5ff1a-d2ed-4251-b6f0-679e51984398))
+		- Not: Hedef kitlemdeki insanların yerine koyuyorum kendimi. Onların ihtiyaçlarını anlamaya çalışıyorum. || ((2e0e406a-9eaa-412a-b6ae-f8f1e705b727))
+	- Kategori soruları listesi oluşturmak || ((60eeddc0-a93e-430d-9bc0-e26952b704c9))
+		- Burada outline formatından devam edelim. || ((d95b8756-5ef8-402b-8731-990b5c3b624d))
+		- Matris formu vs Liste formu || ((ef406de6-fdb4-4b49-9e3e-77943581b124))
+		- Retrospektif || ((3fe93fa1-6069-473d-bece-90a3696e0ef8))
+	- Büyük resmi hatırlayalım || ((fc317cfb-46de-4cd3-8abd-7c434ce8763f))
+- Bu yöntemleri kullanarak, sizin öncülüğünüzde fikir geliştirelim.	
+	- İsterseniz ekran paylaşımı sizde olabilir.
+	- Ortak bir Google Sheet dokümanı açalım.
+		- Ben gerektiğinde size katiplik yaparım.
+	- Bu bahsettiğimiz yöntemleri kullanarak yeni fikirler üretelim.
+- Beyza egzersiz:
+	- ![Fig01: Kalem çağrışımları](https://images.collabry.org/scs20240326_144556.png)
+	- ![Fig02: Tasnif ağacı oluşturmak](https://images.collabry.org/scs20240326_144645.png)
+	- ![Fig03: Farklı soru formları](https://images.collabry.org/scs20240326_144735.png)
+
+
+

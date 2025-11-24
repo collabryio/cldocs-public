@@ -1,0 +1,190 @@
+tags:: cllb
+date:: 20240322
+- # 20240322-Analiz-Yaratici-Calisma-Egzersizi
+  .
+- [[f/ndx]]
+	- rfr: pprv: [[20240321-Analiz-Yaratici-Calisma-Egzersizi]]
+	  .
+- # f/pnt
+  .
+- Nerede kalmıştık?
+	- rfr: [[20240321-Analiz-Yaratici-Calisma-Egzersizi]]
+		- rfr: Örnek: Ana iskelet yaklaşımını nasıl farklılaştırabiliriz? || ((dc14c5c2-296d-4c94-adc6-5bc37c066248))
+	- Dün a01 yani ilk yaklaşımı uyguladık.
+	- Şimdi ikinci yaklaşımı da uygulayalım.
+		- rfr: a02: Her bir maddeye bakıp, buradaki alışılmış kalıplar neler? Bunları yıkarsak, ne olur, diye sorabiliriz. || ((d7fde4c2-bcfa-47c8-8ba2-59d9ba7c5a82))
+- Yine ana iskeleti (girdi problem tasviri) gözümüzün önüne koymamız lazım.
+	- Eski zihin haritasını yine kopyalayalım.
+	- ![Fig01: Ana İskelet](https://images.collabry.org/scs20240321_175309.png)
+	- Şimdi şu soruyu soralım:
+	- Buradaki alışılmış kalıplar neler?
+		- Sonra da bu kalıpları tek tek kıracağız.
+- ![Fig02: Alışılmış kalıpları kırmak](https://images.collabry.org/scs20240322_125009.png){:height 41, :width 245}
+- ![Fig02b](https://images.collabry.org/scs20240322_125133.png){:height 41, :width 94}
+  .
+- Retrospektif: Farklı yaklaşımların kıyaslaması
+  id:: bca9dd96-0544-4fe3-9fd8-fb4895fc7e00
+	- Daha önce farklı yaklaşımlar kullanmıştık.
+	- Önce detaylara odaklandık
+	- Sonra zihin haritası yaptık.
+	- Sonra ana iskeleti çıkarttık.
+	- Ana iskelette farklı sorular sorduk: Neden, nasıl gibi.
+	- Sonra ana iskelete soru olmadan farklı şekillerde yaklaştık:
+		- Birbiriyle ilişkilendirdik maddeleri
+		- Alışılmış kalıpları sorguladık.
+	- Tüm bu farklı yaklaşımlar, bizim problem uzayına dair yeni keşifler yapmamızı sağladı.
+	  id:: 12f8cd0f-ac78-4bc2-add1-7193439f1aea
+		- Problem uzayı, sınırsız zenginlikte bir uzay.
+		- Biz o uzayın, farklı bir kısmına bakınca, yeni yıldızlar keşfediyoruz.
+		- Ama farklı şekillerde bakınca da yine yıldızlar fark ediyoruz.
+			- Farklı şekillerde bakmak = farklı yaklaşımlar kullanmak.
+		- Mesela, Kadıköy'e gittiğimizi düşünelim.
+			- Yürüyerek gidebilirim. Ana yoldan gidebilirim.
+			- Yan yoldan gidebilirim.
+			- Yan yoldan giderken, zıplayarak gidebilirim.
+			- Dolana dolana gidebilirim.
+			- Koşarak, uçarak, arabayla sayısız farklı yoldan gidebilirim.
+			- Her gidiş yolumda ve yaklaşımımda, farklı şeyler görürüm.
+			- Yeni şeyler görmemizi sağlar, yaklaşımlarımızı değiştirmek.
+		- Problem uzayı da böyle. Sınırsız zenginlikte bir uzay.
+			- Biz her farklı yaklaşımla yeni şeyler görürüz.
+			- Eğer görmüyorsak, muhtemelen kalıplarımızın içine sıkışmışızdır.
+			- O zaman kalıpların farkına varmalıyız. Onları kırmalıyız.
+- Elimizdeki problemler || ((5cf05916-e720-4e7f-ad3e-17bebae419f5))
+	- Figma ile ilgili sorular çıkartmak +
+	- Kategori soruları listesi oluşturmak
+	- Kullanıcı deneyimi ile ilgili varyantlar üretmek ~
+	- Uygulamanın dashboard tarafıyla ilgili yeni fikirler üretmek ~
+	- Uygulamayla ilgili yeni ihtiyaç fikirleri geliştirmek +
+	- Topluluk oluşturmak için içerik fikirleri üretmek
+		- Buradan devam edelim
+- Topluluk oluşturmak için içerik fikirleri üretmek
+  id:: a9c50aa9-c589-4ca1-9d69-cbe01ed57f55
+	- İçerik pazarlaması (Content marketing)
+	  id:: 11577602-8e56-434a-ba13-a21970489f97
+		- rfr: [[org/marketing]]
+		- Fiziksel mağazalarda en önemli şey lokasyon.
+			- Eğer lokasyon kalabalık yerdeyse, mağazaya ciddi bir müşteri trafiği kazanırsınız.
+		- Dijital uygulamalarda lokasyon diye bir şey yok.
+			- Yaya trafiğinin karşılığı, web sitesi trafiği.
+			- Web sitemize olabildiğince çok trafik getirmeliyiz.
+			- Bunu da birkaç yoldan yapabiliriz:
+				- Organik
+					- Arama (Google)
+					- Sosyal medya (Facebook, twitter, instagram)
+					- Linkler (Başka sitelerden bizim sitemize linkler)
+				- Reklam trafiği
+			- Maliyet etkinlik açısından en etkili trafik kaynağı, arama trafiğidir. Google'dan gelen trafiktir.
+				- Google'dan nasıl trafik geliyor?
+					- Bizim bir web sitemiz var.
+					- Bu web sitesindeki tüm metin, görsel, video içerikleri google indeksler.
+					- Kendi veritabanına ekler.
+					- Daha sonra bir kullanıcı bir anahtar kelimeyle (keyword) arama yaptığında, Google bizim web sitemizde o anahtar kelimeye ait bir içerik var mı ona bakar.
+					- Eğer varsa, o içeriği kullanıcıya sunar.
+					- Ancak o anahtar kelimede sayısız başka web sitesi bulunabilir.
+					- Dolayısıyla Google bir sıralama yapması gerekir.
+					- Genelde şöyle bir şey var:
+					- İnsanlar Google'da karşılarına çıkan ilk sayfaya sadece giriyor. İlk sayfada da ilk 3 linke giriyor. Alttaki linklere girmez.
+					- Dolayısıyla önde çıkmamız gerekiyor.
+				- Nasıl Google'da nasıl öne çıkarız?
+					- Kaliteli, orjinal içerik üretirsek, öne çıkmamız kolay olur.
+					- Kalite ne demek?
+					- Kullanıcı o anahtar kelimeyle alakalı aradığı bilgiyi, bizim web sitemizde bulabiliyorsa, bu kaliteli demektir.
+					- Google tüm kullanıcıların davranışlarını takip ediyor.
+					- Bir siteye bir kullanıcı girdikten sonra, ne kadar süre orada kalıyor? Ne yapıyor? Onlara bakıyor.
+					- Gerçekten ihtiyacını karşılıyorsa, kullanıcı, o zaman Google diyor ki, bu kaliteli bir web sayfasıdır diyor. Onun puanını yükseltiyor.
+					- Başka bir mekanizma da şu:
+					- Bizim web sayfamıza, başka insanlar linkler veriyor, kendi sayfalarından.
+					- Bu durumda, Google düşünüyor ki, bu web sayfası farklı yerlerden link aldığına göre, değerli bir sayfa olmalı diyor.
+					- Ne kadar çok link alırsak iyi bir şey. Ayrıca kaliteli sitelerden link alırsak bu daha da iyi bir şey.
+			- Kaliteli ve orjinal içerik üretmeliyiz.
+				- Bunu yaparsak, Google bizi trafikle ödüllendiriyor.
+				- Bu trafik de, satışa veya başka yollardan ticari bir gelire dönüşür.
+	- Neden topluluk oluşturmamız gerekiyordu?
+		- ProductHunt'tan lansman yapacağız.
+		- Lansman yaptığımız gün, ürünlerimize bol miktarda like gelmesi gerekiyor.
+		- Çünkü PH, en çok like alan ürünleri insanlara gösterir.
+		- Lansmanda bol miktarda like almak için de, önceden bizim ürünlerimizle ilgilenecek insanların bağlantı bilgilerine ihtiyacımız var.
+		- Lansman günü, onlardan ricada bulunacağız. Bizim ürünümüzü like etmeleri için.
+		- Topluluk, bizim ürünümüzle ilgilenebilecek insanlar.
+		- Kaliteli içerik, hem topluluk geliştirmemizi sağlar, hem de google'dan organik trafik elde etmemizi sağlar.
+			- Dolayısıyla işin başında hep kaliteli içerik üretme var.
+	- TODO #p/beyza: Tüm sosyal medya hesaplarını pdb_resource.xlsx içine koyalım.
+	- Dijital pazarlama inanılmaz büyük bir derya.
+		- Bunun içinde içerik pazarlaması da çok büyük bir dünya.
+- Nereden başlayalım?
+	- Bu sefer metin outline olarak ilerleyelim
+	- Bu sefer çok yöntemli gitmeyelim. Daha serbest modda takılalım.
+	- Serbest bir şekilde içerik fikirleri geliştirme için yapılabilecek şeyleri çıkartalım. Veya yeni içerik fikirleri.
+	- Rassal bir tarama yapalım.
+- İçerik fikirleri taraması - Brain dumping 20240323
+  id:: 8e0d0893-286b-47a0-9cc5-af3400b31774
+	- Brain dumping: Aklımıza gelen şeyleri herhangi bir belirgin yöntem takip etmeden boşaltmak
+	- Web scraping ~ data scraping
+		- Web scraping: Tanımı: Otomatik programlarla (bot) web sitelerini tarayıp, onlardan veri toplamak.
+		- Neden bunu yapacağız?
+			- Çok miktarda içerik üretmemiz gerekiyor.
+			- Ama öyle böyle değil. İnsan gücüyle üretebileceğimizin çok ötesine geçmeliyiz.
+			- Binlerce, onbinlerce sayfa üretmemiz gerekiyor.
+			- Bunu insanlara yaptırırsak, hem çok yavaş olur, hem de çok maliyetli.
+			- Çok hızlı ve otomatik yapmalıyız.
+		- Ne tür içerikler olacak?
+			- Bizim hedef kitlemiz neydi?
+				- Tüm toplum.
+				- Toplumun tüm ilgi alanlarına hitap edeceğiz.
+				- Turizm
+					- Yemek yerleri
+					- Gezi yerleri
+					- Müzeler
+					- Doğal mekanlar
+						- Deniz mekanları
+						- Orman ortamları
+						- Plajlar
+						- Trekking mekanları
+		- Bunun gibi onlarca, yüzlerce ilgi alanı var.
+			- Hepsine girebiliriz.
+			- Her bir ilgi alanında yüzlerce alt konu başlığı var.
+			- Biz bu kadar konuyu nasıl kuşatacağız?
+			- İnsan olarak bu kadar çok konuyu kapsayamayız.
+			- Ancak otomatik programlarla kuşatabiliriz.
+		- Google'da son kullanıcı arama yapar: "Marmaris'teki oteller" anahtar kelimeleriyle
+			- ![Google arama sonucu](https://images.collabry.org/scs20240322_145246.png)
+			- Bizim hedefimiz şu:
+			- eniyi5.com web sitesi bu arama sonucunda, ilk 3 sırada görünebilsin.
+			- Bunu yapabilirsek, mükemmel bir başarı olur.
+			- Bunun faydası ne olacak?
+			- Marmaris'te otel arayan insan, otomatikman niyi5.com sitesinden haberdar olacak.
+			- Bizim sitemize girecek.
+			- Sonra web sayfasının yanına veya sonuna veya bir yerine bilgi koyacağız.
+			- Bizim böyle bir uygulamamız var. Buraya girip, en iyi oteller sıralamalarını görebilirsiniz.
+			- Adam bizim uygulamamıza girecek. Kayıt olacak.
+			- Belki sadece mevcut listeyi gözden geçirecek.
+			- Ama artık adamın kafasına biz girmiş olacağız.
+			- Yarın bir gün, bir şeye ihtiyacı olduğunda bizi hatırlayacak.
+			- Mesela araba alacağı vakit. En iyi araba nedir? Bunu belki yine google'a soracak. Sonra bizim uygulamamızda soracak.
+		- Bu yüzden tonla içerik üretmemiz gerekiyor.
+			- Bunu elle yapamayız.
+			- Otomatikleştirmeliyiz.
+		- Hangi siteleri scrape etmeliyiz?
+			- Turizm -> etstur, trivago
+				- Yemek yerleri -> zomato, google maps, yemeksepeti, trendyol yemek
+				- Gezi yerleri -> gezi siteleri
+				- Müzeler -> kültür siteleri, biletix
+		- O zaman bir öncelikle hangi kategorilerde içerik üreteceğiz, onu çıkartalım.
+			- Bunu da başka siteleri scrape ederek bulamaz mıyız?
+			- Hangi siteyi scrape ederek kategorileri bulabiliriz?
+				- eticaret siteleri: akakce, hepsiburada, ...
+				- eğitim siteleri: udemy, btk
+				- directory: yahoo, dmoz (archive.org)
+				- Sosyal medya: ekşisözlük kategorileri, mynet
+				- Kütüphane kategorileri
+		- Web scraping roadmap
+		  id:: 38e13630-7b4d-4ff0-a982-a13bfbdf4f7c
+			- Önce tüm ilgi alanlarına ait kategorilerin listesini çıkartmalıyız.
+				- Bunun için dmoz veya benzeri kategori veritabanlarından yararlanacağız.
+			- Bu siteleri tarayarak, tüm kategorilerin listesini çıkartacağız.
+				- Bunları önceliklendirme yapacağız. Mesela o kategorideki link sayısına bakarak.
+				- Bu kategorilerin her biriyle ilgili bilgileri scrape edebileceğimiz web sitelerini bulacağız.
+				- Bu siteleri scrape ederek, onlardan topladığımız verileri web sayfasına haline getireceğiz.
+	- Bir sonraki oturum
+		- İçerik fikirleri üretme konusunda başka neler yapabiliriz?

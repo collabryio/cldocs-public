@@ -1,0 +1,185 @@
+tags:: cllb
+date:: 20240328
+
+# 20240328-Analiz-Yaratici-Calisma-Egzersizi
+.
+- [[f/ndx]]
+	- rfr: pprv: [[20240327-Analiz-Yaratici-Calisma-Egzersizi]]
+	- rfr: video: https://collabry166.sharepoint.com/sites/collabry/_layouts/15/stream.aspx?id=%2Fsites%2Fcollabry%2FShared%20Documents%2FVideo%2FAnaliz%20Yarat%C4%B1c%C4%B1%20%C3%87al%C4%B1%C5%9Fma%20Egzersizi-20240328_132022-Meeting%20Recording%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopiedShareExpControl%2Eview
+.
+# f/pnt
+.
+- rfr: Figma zihin haritası: https://www.figma.com/file/GvuZQcgJyXdJVoZTAgAXPn/20240326-icerik-olusturma?type=whiteboard&t=ahibO07cUaaiqf6Z-0
+- GG:
+	- Çok sayıda başlık var.
+	- ![Başlık Listesi](https://images.collabry.org/scs20240328_133542.png)
+	- Geri bildirimler:
+		- Figma'yı zihin haritalaması veya çizim için kullanın.
+			- Ancak tablo veya listeler için, Excel/Google Sheets kullanın.
+			- Aynı anda iki uygulamayı da açın.
+				- Zihin haritalaması için, Figma'dan devam.
+				- Listelemeler için Google Sheets.
+				- Ekranı ikiye bölün.
+		- Çok sayıda konu başlığı var.
+			- Bunlarla ilgili sorular ve seçenek listeleri oluşturabiliriz.
+		- Zihin haritalarının da sayısını artıralım.
+			- ![Zihin haritası](https://images.collabry.org/scs20240328_133825.png)
+			- Bu zihin haritaları için, Figma kullanmanız şart değil.
+			- Kağıt üzerinde de yapabilirsiniz.
+			- Kağıt üzerinde yaptınız diyelim, bunları da yine dijitalleştirin.
+				- Mesela fotoğrafını çekip, Figma'ya yükleyebilirsiniz.
+				- Veya gdrive'da ekip klasörüne koyabilirsiniz.
+				- Daha sonra Excel'de listeyi oluştururken, oraya referans verirsiniz.
+			- Zihin haritalarınızı dijitalleştirirseniz, size daha iyi geri bildirim verebilirim.
+	- Mevcut zihin haritasını zenginleştirelim:
+		- ![Fig01: Sivilce zihin haritası](https://images.collabry.org/scs20240328_134329.png)
+		- Doğum lekesi -> doğum -> fiziksel hasarlar
+		- Daha önce bahsettiğimiz yöntemler:
+			- Zihin haritası
+			- Alışkanlıkları kırmak
+			- Revizyon
+			- Ortaklık ve farklılıklar: Tasnif ağacı
+				- Genelleştirmek
+				- Özelleştirmek
+				- Aynı seviyede farklılaştırmak
+			- Farklı maddeleri birleştirmek
+			- Örüntüleri bulmak
+			- Matris formu
+	- q: Aynı seviyede farklılaştırmak ne demek?
+		- Önce elimizde bir kategorik tasnif ağacı olmalı.
+		- Tasnif ağacı olması için, önce üst kategori ve onun alt kategorileri olmalı.
+		- Yani bir parent-child veya üst-alt sınıf hiyerarşisi.
+		- Dolayısıyla önce mevcut zihin haritamızdan böyle bir kategori ağacı çıkarmalıyız.
+		- Bunun için de zihin haritasındaki farklı kavramları gözden geçirip, burada hangi genelleştirmeler yapılabilir, kavramlar arasında ona bakacağız.
+		- ![Fig01: Sivilce zihin haritası](https://images.collabry.org/scs20240328_134329.png)
+		- Tek tek kombinasyonlara bakıyorum:
+			- Leke ve besin. Bunların arasında bir ortaklık var mı?
+				- Bir yanıt bulamadım.
+			- Cilt ve besin. Ortaklık var mı?
+				- Bir yanıt bulamadım.
+			- Aramaya devam ediyorum.
+				- Leke, yan etki ve sivilce. 
+				- Bu üç olgu, hepsi bir cilt arızasıdır.
+			- Dolayısıyla bu 3 kavramı, bir cilt arızası genellemesi altında birleştirebilirim.
+		- ![Fig02: Genelleme: Yukarı yönlü hareket](https://images.collabry.org/scs20240328_135312.png)
+		- Cilt arızası genellemesi, 3 tane alt kategori içeriyor.
+			- Genellemelerin ortak özelliği şudur:
+			- A bir B'dir. Bu türden cümleler kurabilirsin. A, B'nin alt kategorisi olması durumunda.
+			- Buna "is-a" relation (ilişkisi) diyoruz.
+			- Bir leke, bir cilt arızasıdır.
+			- Bir ilaç yan etkisi, bir cilt arızasıdır.
+			- Bir sivilce, bir cilt arızasıdır.
+			- Bu üç alt kategori de, üst kategorinin birer alt kümesi veya örnekleridir.
+		- Özelleştirme nedir peki?
+			- Bunun tam tersi
+			- Başka hangi cilt arızaları bulunur?
+			- Şöyle de sorabilirim: Cilt arızasına başka hangi örnekler vardır?
+			- ![Fig03: Özelleştirme: Aşağı yönlü](https://images.collabry.org/scs20240328_135904.png)
+			- Cilt arızasının başka örnekleri nelerdir?
+			- Deri kızarıklığı, güneş yanığı, alerji çıkarma
+		- Yan tarafa doğru gitme.
+			- ![Fig04: Yana doğru genişleme](https://images.collabry.org/scs20240328_140142.png)
+			- İki türlü yana doğru genişleyebiliriz:
+				- Ya "sivilce", "leke" gibi başka neler var deriz?
+				- Ya da "cilt arızası" gibi başka neler var deriz?
+			- Aslında her yana doğru genişleme, implicitly/explicitly (imaen-gizlice/zahiren-açıkça) bir üst kategorinin özelleştirmesidir.
+				- Not: Aradabir ben Arapça veya İngilizce özel kavramlar kullanırım.
+					- Bundan da çekinmeyin.
+					- Burada aslında bir felsefe yapıyoruz.
+					- Dolayısıyla felsefecilerin alışık olduğu terimlere biraz yakın olmalıyız.
+	- Kaldığımız yerden devam: Mevcut zihin haritasını zenginleştirelim:
+		- ![Fig01: Sivilce zihin haritası](https://images.collabry.org/scs20240328_134329.png)
+		- Doğum lekesi -> doğum -> fiziksel hasarlar
+		- Daha önce bahsettiğimiz yöntemler:
+		  id:: 04082b06-730b-478a-a9c4-178c1b7558f1
+			- Zihin haritası
+				- Çağrışımlarla
+				- Figma, Freeform gibi kanvas çizim araçlarıyla
+				- Kağıt üzerinde
+				- Metin tabanlı outline formatında
+				- Detay seviyesine göre
+					- Detaylara odaklanarak haritalamak
+					- Ana hatları çıkarmak
+					- Brain dumping
+				- Hareket boyutuna göre
+					- Önce yatay sonra dikey gitmek (Önce kapsayıcı olun, sonra detaylara girin)
+					- Önce dikey sonra yatay gitmek (En baştan detaylara girin, sonra kapsayıcı olun)
+			- Alışkanlıkları kırmak
+			- Revizyon
+			- Ortaklık ve farklılıklar: Tasnif ağacı
+				- Genelleştirmek
+				- Özelleştirmek
+				- Aynı seviyede farklılaştırmak
+			- Birleştirmek: Farklı kavramları birleştirmek
+			- Örüntü aramak
+			- Matris formu
+				- İki boyutlu
+				- Çok boyutlu
+			- Başkalarından esinlenmek
+				- Derleme yapmak
+				- Başkalarının eserlerini dolaşmak
+			- Problem tasvirini: Girdi ve çıktı olarak önümüze koymak
+		- Şimdi bu yöntemleri alıp, elimizdeki zihin haritasını bunlarla nasıl zenginleştirebiliriz, diye düşünelim.
+	- Alışkanlıkları kıralım:
+		- ![Fig01: Sivilce zihin haritası](https://images.collabry.org/scs20240328_134329.png)
+		- Şimdi bu girdiyi alalım ve burada şunu soralım:
+		- Şu ana geliştirdiğimiz kavramlar, hangi sınırların içinde?
+		- Bütün bu kavramlar, hep cilt sağlığı ve fizyolojisi hakkındaydı.
+		- O zaman, şimdi ciltle ilgili olacak, ama fizyolojisiyle olmayacak şeyler bulalım.
+		- Örnek:
+			- Psikolojinin cilt güzelliğine veya canlılığına etkisi
+			- Cildin bir insanın ırkını göstermesi
+			- ![Fig05: Alışkanlıklarımızı kırmak](https://images.collabry.org/scs20240328_143010.png)
+		- MNÇ: Ciltte fizyoloji dışında çok fazla bir alan olmayabilir, sanki?
+		- Biraz rassal bir kavram bulalım. Bunun ciltle ilişkisini soralım. Bu sayede acaba fizyolojik kavramsal sınırlarımızı kırabilecek miyiz, bakalım.
+			- Para -> Cilt bakımı satın alma -> Genelleştirebiliriz, para güzelliği, mutluluğu birçok zaman sağlıyor.
+				- Satın alamayacağı şeyler var mı?
+					- Bazı bakımlar aslında parayla değil, sporla oluyor.
+					- Veya psikolojiyle oluyor.
+			- Psikoloji -> mutluluk -> Mutluluğun insanın yüzüne yansıması.
+				- Tersi de var: Çirkefliğin insana yansıması. Nur yüzlü. Meymenetsiz.
+			- Fanus -> dallar -> havayı temizler -> yüzüme yansır
+				- Yüzünüzü temizleyecek oda bitkileri? Tütsüler.
+			- Cilt temas
+				- Çocuklara temas -> duygusal güç
+				- Eşler arası temas -> ilişkileri sağlamlaştırmak
+				- Yaşlılara temas -> el öpme -> saygı 
+					- Yaşlı bir insan ne hissediyor bunda? -> Değer verildi -> Hayatı anlamlandırır
+						- Yaşlandığımızda hayatımızı anlam katan ritüeller?
+				- Yaşlı -> Kaplıca -> Sağlık + eğlence
+			- Korku, ürperti
+			- Şehir -> nemli bölge vs kuru bölge
+				- Toplu taşımadaki yoğunluk -> yakın temas rahatsızlığı -> sıkışıklık ve huzursuzluk
+		- Not: Alışkanlıkları kırmak yöntemiyle bir miktar zenginleştirdik.
+			- Ayrıca bunu yaparken, metin tabanlı outline veya çağrışımları kullandık.
+			- Bu da farklı bir yol oldu.
+	- Birleştirmek: Farklı kavramları birleştirmek
+		- ![Fig06: Birleştirmek](https://images.collabry.org/scs20240328_143731.png)
+		- Şu 3 kavramı birleştirelim dedik:
+			- Paranın satın alması
+			- İlişkiler
+			- (İlaçların) yan etkisi
+		- Şu konulara ulaştık:
+			- İlişki + para -> Menfaat evlilikleri -> yan etkisi: stres + entrika + cinayet -> yıkım
+				- Menfaate dayalı ilişkiler -> Kin + Politik kültür (sinsilik)
+			- İlişki + yan etki -> ilaçların ilişkilere etkileri
+				- psikolojik ilaçlar -> aşırı enerji + yorma + odak kaybı
+	- Not: Bu işin sınırı ne? Nereye kadar gidelim?
+		- Bunun sanırım doğru bir cevabı yok.
+		- Maksat, sınırlı zamanda olabildiğince, uzayı hem çeşitlilik açısından, hem nicelik açısından daha fazla dolaşabilmek.
+		- Kendinizi aşırı miktarda zorlamayın.
+		- Mükemmellik diye bir şey yok.
+			- En mükemmel, orjinal fikri bulamayız.
+		- Amaç şu: Biraz daha zenginleştirmek. Biraz daha bu yöntemleri hayatımıza sokmak. Üretkenliğimizi artırmak.
+		- Her şeyin başı, gerçekten bu işlerden keyif alabilmek.
+			- Eğer onu hissetmiyorsak, bir duralım. Bir yerlerde yanlış yapıyoruzdur.
+			- Önce onu bir düzeltelim.
+- Ödev:
+	- Notlarımızın defalarca üzerinden geçin.
+	- Hem her geçişte farklı şeyler yakalarsınız, hem de zihninize daha iyi oturur.
+	- Kendi yorumlarınızla özümsemeyi unutmayın.
+	- İçerik başlıkları + kategori listesini (soruları) üretmeye devam edelim.
+	- Çok sayıda (yüzlerce) konu başlığı üretmeye çalışalım.
+	- Farklı yöntemleri kullanalım.
+	- Bunları dijitalleştirin, daha sonra üzerinden geçebilmemiz için.
+

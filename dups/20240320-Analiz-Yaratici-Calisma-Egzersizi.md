@@ -1,0 +1,325 @@
+tags:: cllb
+date:: 20240320
+
+- # 20240320-Analiz-Yaratici-Calisma-Egzersizi
+  .
+- [[f/ndx]]
+	- rfr: pprv: [[20240319-Analiz-Yaratici-Calisma-Egzersizi]]
+	- rfr: video: 20240320-Analiz-Yaratici-Calisma-Egzersizi.mp4
+	  .
+- # f/pnt
+  .
+- En son kaldığımız yer:
+	- rfr: Gereksinim ağacını kullanarak, yeni ihtiyaç fikirleri üretelim || ((1d1b9e2f-5f30-4ebf-8320-73144e614a63))
+	- Dün en son "Kullanıcı niçin arama yapar?" sorusunu sormuştuk.
+		- Bununla ilgili kullanıcının yerine geçip, bir hayal kurma çalışması yapmıştık.
+		- rfr: Kullanıcı niçin arama yapar? || ((2adf6016-df25-4009-a3bd-4c61e7b6af8a))
+		- Fakat bu hayal kurmanın sonucunda, arama ile ilişkili yeni bir ihtiyaç fikri bulamadık.
+		- Problem değil.
+		- Her yaratıcı çalışmanın sonunda mutlaka yeni farklı bir şey çıkacak diye bir şey yok.
+		- Bu bizi hayal kırıklığına uğratmasın.
+		- Böyle bir durumda, pozitif yaklaşıp, farklı bir yaklaşımla aynı probleme tekrar girebiliriz.
+		- Veya başka bir problem alabiliriz.
+		- Bazen bazı problemler çok münbit, bereketli olmayabilir fikir üretmek açısından.
+		- Bazı problem alanlarından yeni fikir çıkartmak çok zor olabilir.
+		- Bu durumda ya yaklaşımımızı değiştirmeliyiz, ya da başka bir probleme gitmeliyiz.
+		- İnat etmenin çok anlamı yok.
+	- Önce farklı bir yaklaşımla tekrar deneyelim.
+	  id:: a800bb74-98ef-4b35-9f6d-1168e94ea8bd
+		- Yine aynı problem:
+		- Arama yaparken nerede yenilik yapabiliriz?
+		- Buna hayal kurarak veya niçin arama yapar sorusuyla başka bir şekilde yaklaşalım.
+		- Not: Yeni bir problem önüme geldiğinde, genellikle boş bir tuval (kanvas) açarım.
+			- Bunu normal kağıt kalem olarak da yapabiliriz.
+			- Veya Freeform, Figjam gibi serbest çizim uygulamalarını da kullanabiliriz.
+			- Veya bazen de düz metin outline açarak ilerlemeyi tercih ederim.
+		- TODO #p/beyza: YZ ile ilgili problemler bulduğumuzda, bunları Hakan'a aktaralım.
+			- Tüm YZ olası problemlerinin bir listesini üretelim.
+		- Freeform'da boş bir tuval açtık.
+			- Burada farklı sorular sorarak yeni ihtiyaç fikirleri bulmaya çalışalım.
+			- ![Fig01](https://images.collabry.org/scs20240320_134051.png)
+			- Bu tarz çalışmaya, zihin haritalaması (mind mapping) diyoruz.
+			- Zihin haritası bir miktar çıkardıktan sonra, o fikirleri yazılı olarak da dosyamıza aktaralım.
+		- Zihin haritası: Arama
+		  id:: a965620d-4f4f-48a9-b005-d339a03ba901
+			- ![Fig01: Zihin haritası](https://images.collabry.org/scs20240320_134051.png)
+			- Arama ile ilgili yeni fikirler
+				- Niçin?
+				- Nasıl arama yapar?
+					- Başka nasıl arama yapabilir?
+						- fkr: Sesli arama
+						- fkr: Bulunduğumuz mekana yakın seçenekler ve onlara dair sorular
+							- Örnek: Çeşme'deyiz. Bu bölgede konumlanmış hangi seçenekler var:
+								- Alaçatı X oteli, Çeşme Y restoranı.
+								- Bu seçeneklerin içinde bulunduğu soruları önerir. #f/ai
+								- Örnek: Çeşme'deyiz. Çeşme'deki insanların sorduğu sorular veya yanıtladığı sorular önerilebilir. #f/ai
+							- Anahtar kelime girmeden arama yapılabilir mi?
+								- fkr: "otel" yazınca onunla ilişkili aramalar veya sorular gelsin.
+									- Google önerileri gibi
+						- Mekansal arama gibi, başka neler var yapılabilecek?
+							- Mekan bir fiziksel ölçü. Diğer fiziksel ölçülerle ilişkili sorular
+								- fkr: Hava durumu
+									- Uygulama konumumuzu bilir. Buradan o anki hava durumunu bulur. O hava durumuna ait soruları çıkartabilir.
+							- fkr: Güncel durum.
+								- Örnek: Siyaset. Mevcut güncelde seçim var. Seçim ortamında sorulan soruları önerebilir. #f/ai
+							- fkr: Çeşme'deyiz. Uygulama şu çıkarımı yapar: Çeşme'deki insanlar tatil yapar genellikle. #f/ai
+								- Tatil yapan insanların sorduğu sorular nelerdir? Bunları önerebilir.
+				- Retrospektif: Arama Fonksiyonu Zihin Haritalama
+				  id:: 530f289e-3374-4d80-a0e2-6fdca07dfbef
+					- 1. Zihin haritalamasıyla başlayalım dedik.
+					- 2. Fakat nasıl başlayacağımız belirsizdi.
+					- 3. Dünkü yaklaşımımızı hatırladık (Neden arama yapar sorusuyla) ve haritaya onu koyduk.
+						- Böylece zihnimizi problem alanına ısıttık.
+					- 4. "Neden kullanıcı arama yapar" gibi başka hangi sorular sorabiliriz, diye sorduk.
+					- 5. "Nasıl arama yapar" sorusuyla devam edelim dedik.
+					- 6. Birkaç seçenek bulduk. Fakat tıkandık.
+					- 7. Şunu sorduk kendimize: "Anahtar kelime girmeden arama yapılabilir mi?"
+						- Örüntü: Alışkanlıklarımızı/varsayımlarımızı kırma örüntüsü
+					- 8. Bu soru, bizi "bulunduğumuz mekana yakın seçenekler önerme" fikrine benzer başka fikirler var mı, bunu aramaya yöneltti.
+						- Mekansal önerilerde de kullanıcı anahtar kelime girmiyor.
+						- Uygulama tahmin etmeye başlıyor.
+					- 9. Mekan ile benzerliği olan şeyler bulmaya çalıştık.
+						- Fiziksel ölçülere girdik.
+						- İçinde bulunduğumuz haber ve güncel duruma girdik.
+						- Ben bir mekandaysam, orada benim bulunma gerekçemi temel alarak çıkarım yapabiliriz, diye düşündük.
+				- Örüntüler: Farklı sorular sorma + Alışkanlıkları kırma
+				  id:: f16ce631-8f47-4c16-af45-76fe94b4578f
+					- Zihin haritalaması
+					- "Başka bunun gibi ne yapabiliriz?" örüntüsü
+						- Niçin sorusundan Nasıl sorusuna geçtik
+						- Mekana yakın seçeneklerden, bunun gibi başka neler var, dedik.
+					- "Alışılmışın dışında ne olabilir" örüntüsü
+						- "Anahtar kelime girmeden arama nasıl yapılır" sorusunu sorduk.
+			- Şimdi bu zihin haritalaması yaklaşımını devam ettirelim.
+				- Bu sefer outline metin formatında zihin haritalaması yapmayı deneyelim.
+				  id:: 0d1b587e-5993-4fae-99d1-f6e0971cdc86
+				- Not: Kalıplara da sıkışmayalım hiçbir zaman.
+					- Problem çözmenin kendisi tek başına tek değerli olan şey değil.
+					- Problemleri farklı şekillerde veya yollarla çözebilmek, bu da başlı başına bir değerdir.
+					- Bir problemi A kişisi bir yöntemle çözer. Bu güzel.
+					- B kişisi başka bir yöntemle çözer. Belki daha yavaş ve uzun olabilir. Ama olsun, farklı bir yöntemle çözmenin kendisi başlı başına bir değerdir.
+					- Çünkü bu bizi problemlere farklı yaklaşımlarla ve yöntemlerle yaklaşmaya alıştırır.
+					- Elimizde tek bir alet olmaz.
+					- Özellikle ilköğretim matematik problemlerinde bunu çok görürüz.
+					- Aynı problemi farklı öğrenciler farklı yollarla çözebilir.
+					- Bu çok güzel bir şey. Biz de olabildiğince, alet çantamızı hem çeşitlendirmeye hem de büyütmeye çalışalım.
+					- Hep aynı yöntemi kullanmayalım. Bir yöntemden başka yönteme geçelim sürekli olarak.
+					- Bu yüzden, az önce yaptığımız zihin haritalamasına metin outline formatında devam edelim.
+				- Not: Şu an hafif bir kaygı hissediyorum kendi içimde.
+				  id:: 1b12b2db-7853-4f7b-8154-d9f7d068f822
+					- Biraz önce bir şeyler yaptık.
+					- Acaba şimdi aynı şekilde yeni şeyler yapabilir miyim, bilemiyorum.
+					- Belki yapamayacağım.
+					- Bunun kaygısını hissediyorum.
+					- Bir yandan da kayıt alıyoruz, her şey spontan. Ön hazırlık yok. Bunun getirdiği bir "utanma" duygusu da geliyor.
+					- Bu yaratıcılıkta olmazsa olmaz bir şeydir.
+					- Utanma ve kaygı duygusu her zaman olacak.
+					- Kaygıyı bastırmaya çalışmayalım. Kaygıdan kaçmaya da çalışmayalım.
+					- Kaygımızı veya duygularımızı olduğu gibi benimseyelim.
+					- Şunu diyelim kendimize: "Ben aciz, sınırlı bir insanım."
+					- "Ama şansımı denemek istiyorum. Denemekten bir zarar gelmez."
+					- "Hiçbir şey çıkmasa bile ne olacak?"
+					- Bu tarz öz telkin faydalıdır, ama bu da yeterli olmaz.
+					- Kaygı hep olacak. Bu varoluşsal bir duygu. Bundan kurtuluş yok.
+					- Her zaman bununla beraber yaşayacağız.
+					- Kendimizi cesaretlendirmeye çalışabiliriz.
+					- Tevazu göstermek.
+					- Espri yapmak.
+					- Kaçma durumunda kaybedeceğin çok şey olacağının farkına varmak.
+					- Bunların hepsi kaygının yükünü hafifletir.
+					- Bunlarla biraz kaygıyı hafifletip, işin içine giriyorsun.
+					- Girince zaten bir süre unutuyorsun.
+					- Hissettiğiniz kaygıları pozitif bir duygu olarak değerlendirin.
+					  id:: 039d2693-e760-4149-a8a4-da04747a0b2f
+						- Oruç tutarken insan, aç kalıyor. Açlıktan dolayı acı çekiyor. Ancak orucunu açtığında çok büyük bir mutluluk duyuyor.
+						- Bütün duygusal anlamda acı veren deneyimlerde aynı şey söz konusu.
+						- Acılar bizi büyütür. Beni öldürmeyen acı beni güçlendirir.
+						- Kaygılar veya acılar insanı harekete geçirir. Öbür türlü yatar insan. O da aslında sıkılmaya ve giderek boşluğa insanı sürükler.
+				- Zihin haritası outline:
+				  id:: e9b5d9e1-620d-4625-85fe-61adc9f4e399
+					- Arama
+						- Niçin?
+						- Nasıl?
+						- Not: Kısa kısa notlar alıyorum.
+							- Şu an çünkü üretme safhasındayım. Çok uzun yazarsam, yaratıcı enerji bölünebilir.
+						- Not: Tekrar yapıyorum.
+							- Daha önce ürettiğim fikirleri tekrar yazıyorum, çiziyorum.
+							- Tekrar yapmak çok faydalı bir şey.
+							- Tekrar üzerinden geçerken, yeni şeyler görebiliriz.
+						- Not: Niçin şimdi metin olarak zihin haritasını üretiyoruz?
+							- Farklı yaklaşımlar uygulamak her zaman zihnimizi yeniden resetlememizi sağlar.
+							- Bu da yeni fikirlere açılmamızı kolaylaştırır.
+						- Çizim yaptığımız zihin haritasını metin olarak buraya kısaca aktaralım:
+					- arama
+						- niçin
+						- nasıl
+							- metin alanına giriş
+							- başka nasıl?
+								- sesli arama
+								- mekansal arama
+									- konuma yakın seçenekler
+									- konumdaki insanların soruları
+								- auto-complete tarzı soru önerme: otel -> ilişkili sorular
+								- kelime girmeden arama?
+									- mekan gibi öneri yapma?
+										- fiziksel ölçüler
+											- hava durumu
+										- güncel durum
+											- siyaset: seçim ortamı
+										- çeşme -> tatil çıkarımını yapma
+					- Not: Fikirleri kısa kısa not almak da iyidir.
+					  id:: ef2ebbaa-f71e-4f64-8c50-fb7bdea59847
+						- Kısa veya özlü sözler, zihnimizi daha hızlı hareket etmesini kolaylaştırır.
+					- Not: Bir yerden fikir üretmem lazım. Nereden girebilirim?
+					  id:: 2c77ef08-b7cd-450d-878a-ae962ab15f98
+						- Şimdi örüntüleri kullanacağız.
+							- "Başka bunun gibi ne yapabiliriz?" örüntüsü
+							- "Alışılmışın dışında ne olabilir" örüntüsü
+								- Not: Bu örüntüyü biraz deşifre edelim.
+									- Hep anahtar kelime girerek arama yaptığımızı fark ediyoruz
+										- Bu olmadan arama niye olmasın diye soruyoruz.
+									- İlk adım: ortak özellikleri buluyorum.
+									- İkinci adım: ortak özelliği farklılaştırıyorum.
+									- Bu çok mega örüntü: Tasnif yapma
+									  id:: c968dbf2-56e6-4b8c-83ab-fca67952ff33
+										- Zekanın tanımı: Birbirine benzeyen şeylerin arasındaki farkları; birbirinden farklı görünen şeylerin arasındaki ortaklıkları bulma becerisidir.
+										- Tasnif etmek: Varlıkları ortak yönlerini bulup, üst kategoriler tanımlamak. Farklılıklarını bulup, alt kategoriler oluşturmak.
+										- Belagat/retorik: Güzel (beliğ) söz, efradını cami, ağyarını mani olan sözdür.
+									- "Başka bunun gibi ne yapabiliriz?" örüntüsü -> Tekil örnekten genelleştirme
+									- "Alışılmışın dışında ne olabilir" örüntüsü -> Genel kavramı bulup, o kavramın seviyesindeki farklı örnekleri bulmaktır.
+									- ![Fig02: Genelleştirme ve özelleştirme](https://images.collabry.org/scs20240320_142449.png)
+									- Tasnif yöntemlerinin ve kavramlarının farkına varırsanız, bunları çok yetkin bir şekilde kullanabilirsiniz.
+										- Örüntüleri çok daha kolay görürsünüz.
+										- Tıkandığınız zaman nasıl tıkanıklığınızı aşabileceğinize dair bir fikir üretebilirsiniz.
+										- Büyük resmi kolay görürsünüz.
+										- Detaylarla büyük resim arasında gidip gelebilirsiniz.
+							- Nerede kalmıştık?
+								- Not: Karmaşık problemleri çözerken, hep ileri geri gideceğiz.
+									- Bir parantez açacağız, onu derinlemesine inceleyeceğiz.
+									- Sonra o parantezi kapatacağız. Kaldığımız yeri bulacağız.
+									- Fakat bu arada zihnimiz önceki problemden uzaklaşmış olacak.
+									- Zihnimizi probleme tekrar alıştırmamız gerekecek.
+									- Tekrar edeceğiz, daha önce yaptığımızı, zihnimizi ısındırmak için.
+									- Bu yüzden sürekli eski ara verdiğimiz problemleri tekrarlayacağız.
+									- Problemleri nasıl tekrarlıyoruz. Problemlerin tasvirlerini önümüze getiriyoruz.
+									- Bir de, benim yaptığım gibi outline formatı kullanabilirsiniz.
+					- Nerede kalmıştık?
+						- Arama zihin haritasında
+						- Not: Problem tasvirini gözümün önüne getireceğim.
+						  id:: f83e15c2-95ac-4abe-b4da-6da3ac9b6c41
+							- Şu an içinde bulunduğum durumda, problem tasviri, arama zihin haritasının kendisi.
+							- Dolayısıyla onu açıp gözümün önüne koymam lazım.
+							- ![Problem tasvirine odaklanma](https://images.collabry.org/scs20240320_143210.png)
+							- Problem tasvirini açtım genişlettim, diğer her şeyi kapattım.
+							- Problem tasviri çok büyük olduğu için.
+							- Bunu ben vim'in folding araçlarıyla yaptım.
+							- Ancak siz Logseq'teki expand/collapse komutlarıyla da yapabilirsiniz.
+							- Sol tarafta problem tasviri var.
+							- Sağ tarafta şimdi yeni üreteceğim çıktı olacak.
+							- Not: Bu da benim çok kullandığım yöntemlerden birisi.
+								- Problem çözme sırasında yaptığımız bilgi üretme çalışmalarını bir matematiksel fonksiyon gibi düşünün.
+								- Benim yaptığım aktivite, fonksiyona denk gelir.
+								- Bu aktivitenin girdisi, fonksiyonun girdisidir.
+								- Bu aktivitenin sonunda yeni üreteceğim çıktı ise fonksiyonun çıktısıdır.
+								- ![Fig03: Fonksiyon modeli](https://images.collabry.org/scs20240320_143938.png)
+								- Sol tarafa girdi problem tasvirini koyuyorum.
+								- Sağ tarafta da yeni üreteceğim çıktıyı inşa edeceğim.
+								- Girdi problem tasvirini gözümüzün önüne neden koymak isteriz?
+									- Aksi taktirde onu zihnimizde canlandırmamız gerekir.
+									- Bu da ekstra zihnimize bilişsel yük bindirir.
+									- Not: Bruce Lee.
+										- Su gibi olun. Her şeyi unutun. Sadece o anı yaşayın.
+										- Zihnimizde, esas problem dışında hiçbir yük bırakmayalım.
+										- Zihninizdeki kaygıların farkında olmalısınız.
+										- Onlardan bütünüyle arınmak için ister spor, ister meditasyon gibi teknikleri kullanabilirsiniz.
+					- Nerede kalmıştık?
+						- Arama zihin haritasında
+						- Arama zihin haritasını gözlemleyip yeni fikir üreteceğiz.
+							- Ama nereden başlayayım yeni fikir üretmeye?
+							- Not: Nereden başlamalıyım sorusu, yine yaratıcı çalışmaların hep karşımıza çıkaracağı engellerden biri olacak.
+								- Yazar tıkanması (writer's block) denir, buna.
+								- Herhangi bir yerden başlayabilirsin.
+								- Problem tasvirini (girdi) önüne koy.
+								- Tek tek adım adım detaylarına odaklan.
+								- Sonra bununla alakalı yaratıcı soruları kendine sor.
+								- Örüntüleri kullan, soru sormak için.
+								- Temel örüntümüz: Benzerlerin arasındaki farklar, farklı şeylerin arasındaki ortaklıklar.
+								- ![Zihin haritasının odaklandığım kısmı](https://images.collabry.org/scs20240320_144847.png)
+								- Soru:
+									- Bunların arasındaki ortaklık ne?
+									- Bunları farklılaştıran şey ne?
+							- Bunların arasındaki ortaklık ne?
+								- Öneri yapma hepsinde.
+								- Belirli bir konu var. Onu tespit ediyoruz. Onun alt başlıklarını öneriyoruz.
+								- Evren -> toplum -> birey
+									- fiziksel ölçüler
+									- güncel durum
+									- çeşme -> tatil çıkarımını yapma
+									- Not: Şimdi bu bulduğumuz örüntüyü deşebiliriz.
+										- Fikirleri farklılaştırma için kullanabiliriz.
+										- Şöyle yaparız:
+											- Evrenle ilgili başka hangi önerileri yapabiliriz?
+											- Toplumla ilgili başka hangi önerileri yapabiliriz?
+											- Bireyle ilgili başka hangi önerileri yapabiliriz?
+									- Evrenle ilgili başka hangi önerileri yapabiliriz?
+										- Fiziksel ölçüler:
+											- Hava durumu
+											- Işık durumu -> akşam/gündüz
+											- Suyun sıcaklığı
+											- Yükseklik, rüzgar
+											- Kuraklık, yağmur, sis
+											- Deprem, afet
+										- Çevredeki varlıklar
+											- Canlılar
+											- Binalar
+											- İnsanlar
+											- Arabalar
+											- Şirketler, firmalar, tezgahlar
+									- Toplum
+										- Aktiviteler
+											- Trafik
+											- Yaya trafiği
+											- Konser, alışveriş, ticaret
+									- Birey
+										- Tatilde olma durumu
+										- İşte olabilir
+										- Evli/bekar
+										- Arkadaşlarıyla/ailesiyle
+										- Psikolojik durumu
+										- Mutlu/cansız
+								- Mekana dayalı önerilerde bulunmuştuk.
+									- Peki yukarıdaki durumlarla ilgili öneriler yapabilir miyiz?
+									- Öneride bulunabilmemiz için, bizim öncelikle o durumu ölçebiliyor olmamız lazım.
+									- Mekansal konumu ve hava durumunu ölçebiliyoruz.
+									- Ama yukarıdaki tüm durumları ölçemeyebiliriz.
+									- Esas soru şu: Bu durumları tespit edersek, kullanıcıya ne önerebiliriz?
+									- Faydalı bir şey önerebilir miyiz?
+										- Işık durumu -> akşam/gündüz
+											- Gündüz: Daha fayda odaklı sorular
+											- Akşam: Daha dinlenme, eğlence odaklı sorular
+									- Özellikle bireysel durum, kullanıcının sorularını ve ilgilerini çok ciddi etkiler.
+									- Onu bilirsek, çok daha iyi önerilerde bulunabiliriz.
+									- Ama temel yapı bizim için önemli.
+									- çeşme -> tatil çıkarımını yapma. Buna benzer bir çıkarım mantığı uygulayacağız.
+									- Hepsinde yapay zeka olacak.
+									- Bazılarında ekstra dataya ihtiyacımız var.
+									- Bunları bir şekilde toparlanması gerekecek.
+								- Bunu daha fazla detaylandırıp analiz etmemize gerek yok.
+									- Olabilecek ihtimalleri ciddi bir seviyede taradık.
+									- Nasıl yapılacağına dair bir fikrimiz var.
+									- Gerçekten yapalım dersek, o zaman bunu daha detaylandırırız.
+					- Retrospektif:
+					  id:: b12c7ba3-a825-4e61-845e-219926e14b55
+					  1. Girdi problem tasvirini sol tarafa koyduk.
+					  2. Çıktımızı sağ tarafa ürettik.
+					  3. Aynı anda ikisini de görüyoruz.
+					  4. Temel sorumuzu sorduk: Bunların arasında ortaklıklar ne? Farklılaştıran şey ne?
+					  5. Buradan bir ortaklık örüntüsü bulduk: Evren -> toplum -> birey kalıbı.
+					  6. Sonra bunu detaylandırdık, bunun alt kategorilerini farklılaştırdık.
+					  7. Bu çıkardığımız fikirlerle ilgili, faydalı olur mu? Nasıl yaparız? Sorularını araştırdık.
+					- Buraya kadar yaptığımız yaklaşımları tekrarlayacağız.
+						- Farklı yönlerden bakacağız.
+						- Detaylara gireceğiz.
+						- Olabildiğince problem alanının her köşesini köşe bucak tarayacağız.
+						- Çok sayıda yüzlerce fikir çıkartacağız bunları yaparken.
+						- Sonra bu fikirleri organize edeceğiz.

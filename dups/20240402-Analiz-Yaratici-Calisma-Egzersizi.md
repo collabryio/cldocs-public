@@ -1,0 +1,122 @@
+tags:: cllb
+date:: 20240402
+
+# 20240402-Analiz-Yaratici-Calisma-Egzersizi
+.
+- [[f/ndx]]
+.
+# f/pnt
+.
+- Örneğin, planlama: Hangi işleri yapmalıyız?
+	- Amacımız ne:
+		- Yazılım ekibinin yapacağı çalışmaların taslak planını çıkartmak.
+		- Bunu olabildiğince sade ve somut bir örnek çıktı olarak canlandırmak istiyorum.
+		- Genel: Bir şey üreteceğim vakit, önce o üreteceğim şeyin bir örneğini görmek istiyorum.
+		- Bir WBS yapacağız.
+		- Bu hiyerarşik bir şekilde bizim yazılımdaki fonksiyonları tarif edecek.
+	- input: [[20240330-outline-requirement.md]]
+		- Bu dosyayı temel alarak ana hatlarıyla iş maddelerini çıkartalım.
+	- WBS v01:
+		- Arama
+		- Listeleme:
+			- Etiket, soru, seçenek listeleme:
+				- Etiket listeleme
+				- Soru listeleme
+				- Seçenek listeleme
+			- Liste sıralama
+			- Aynı varlık altında farklı listelere gitme
+		- Soru detay sayfası
+		- Kullanıcı profili sayfası
+			- Kullanıcı geçmişi
+		- Firma dashboard sayfası
+	- 13 tane ana fonksiyon var.
+		- Sırayla bunları yazılımcılara verebiliriz.
+		- Bir yandan bunların her birinin ekran tasarımlarını yaparız.
+		- Ekran tasarımlarıyla beraber detaylı gereksinim tanımlamalarını yaparız.
+		- Bunu yazılımcılar alıp gerçekleştirir.
+	- Başlangıçta, böyle basit bir planlamayla yetinelim.
+	- Burada bir planlama yaptık.
+		- Burada yaratıcılığı nerede kullandık?
+		- Daha önce yaratıcı çalışmalarda hep çok sayıda fikir üretiyorduk.
+		- Buradaysa, çok fikir üretmedik. Kopyala yapıştır yaptık. 
+		- Sonra da eleme yaptık. Gerekmeyen her şeyi eledik. Minimum bir plan oluşturmak için.
+		- Alex Osborn'un Diamond modeldeki yakınsak düşünme modunu uygulamış olduk.
+	- Çok iyi bir plan değil, ama yeterli.
+
+- Örnek: Topluluk yönetimi (community management) otomasyonu?
+	- Daha önce SSP'nin analizini yaparken, suistimallerle alakalı bayağı bir konuşmuştuk.
+		- Bir pazaryeri oluşturmak çok zor bir şey değil.
+		- Ancak oradaki aktörlerin doğru davranmasını sağlamak zor bir iş.
+		- Bir sürü yalan, dolan, trolleme, hile vs. yapılacaktır.
+		- Dolayısıyla bizim baştan bunları öngörüp tedbir almamız gerekiyor.
+	- Birkaç aklımıza gelen problem ve çözüm yöntemi vardı:
+		- Repütasyon puanlaması
+			- İnsanların ürettiği çıktılara
+			- İnsanların like etmek gibi etkileşimlerine
+				- Mikro etkileşimler kolay suistimal edilebilir.
+					- Bu yüzden çok fazla mikro etkileşim yapan insanları işaretleyelim demiştik.
+		- Model çıkarmıştık:
+			- İnsanların yaptıkları eylemler: Birer event.
+			- Bu eventler gerçekleştikçe bir havuzda birikecek. Bir stok oluşacak.
+			- Bu stokların belli eşik değerleri geçmesi durumunda, bir durum değişikliği tetiklenecek.
+			- Belli durumlarda da, kullanıcıların gruplaması değişecek.
+			- Stock-Flow modeli -> State modelini -> Data update
+			- Bir algoritma da çıkarmıştık.
+			- Algoritmada, stock-flow denklemleri ve eşik değerleri, state modelleri veritabanında tutuluyordu.
+			- Dolayısıyla yeni bir denklem, state vs. eklemek programatik bir değişiklik gerektirmiyordu.
+	- Başka hangi stock-flow veya state modelleri kurabiliriz ki topluluk yönetimi daha etkin ve kaliteli olsun?
+		- Burada yine uzayı tarama, ıraksak düşünmeyi kullanabiliriz.
+	- Daha önce neler yapmıştık?
+		- Bir başlangıç noktası olması için.
+	- Bizim sistemimizde eniyi5.com Burada repütasyon olacak mı?
+		- Biz bu itibar puanına neden ihtiyacımız var?
+			- İnsanların görüşlerinden ortalama oluşturmak istiyoruz.
+			- Ama bunun manipüle edilmemesini istiyoruz.
+			- İnsanların verdikleri oyların ne kadar manipülasyondan uzak olduğunu gösteren her şeyi itibar puanlamasında kullanabiliriz.
+		- Buna bir örnek?
+			- Bir hesaptan az zaman aralığında girilen çok fazla oylar manipülatif olmaya daha muhtemeldir.
+				- Geniş zamana yayılmış oylar daha dürüsttür.
+			- Geniş zamana yayılan oy verme aktivitesi -> güvenilirlik puanına katkı sağlar.
+		- Örnek:
+			- Veriyi ikili seçenekler şeklinde alıyor olsaydık, hep soldakini veya hep sağdakini seçen kullanıcı manipülatif olurdu.
+				- Dolayısıyla ne kadar rastgele davranıyorsa, bu da sahiciliğe etki eder.
+			- Rastgele seçenek seçimi -> güvenilirlik puanı
+			- Sıralama örüntüsü: İçerikten bağımsız örüntü olup olmaması
+				- Bir kullanıcı her zaman 1 ve 2'nin yerini değiştiriyorsa
+				- Karşısına çıkan her listeyi direk onaylıyor
+		- Not: Kendimi olabilecek kullanıcı tiplerinin yerine koyuyorum.
+			- Çok alakasız tipleri düşünüyorum.
+			- Bazıları sırf trollemek için girer. Bazısı gerçekten fikrini beyan etmek istiyordur.
+			- Bu kişileri ayırmam gerekiyor. 
+			- Bunların davranışlarını canlandırdım.
+			- Trolleyen kişi olsaydım, ben ne yapardım?
+			- Dürüst kişi olsaydım ne yapardım?
+			- İlk karakter: Veriyi düşünmez. Hızlıca girerdi.
+			- İkinci karakter: Soru üzerine düşünürdü. Yavaş girerdi. Daha az sıklıkta, daha geniş zaman aralığında girer.
+		- Not: Emrelerle iletişim:
+			- Görsel olarak ekranda ne olsun? Oradan değil, biz bu uygulamayla neyi amaçlıyoruz. Buradan başladım.
+			- Direk son sonucu verseydik, insanların yaratıcı problem çözme imkanını da almış oluruz.
+		- Başka ne olabilir? Buna benzer ne olabilir? Bundan farklı ne olabilir?
+			- Trolleyen kişinin bu türde başka davranış kalıpları olabilir mi?
+				- Kullanıcıların davranışları neler?
+					- Sorulara girer
+					- Oylama/sıralama yapar
+		- Uzman kullanıcıları nereden anlayacağız?
+			- Güvenilir kullanıcı listesi olur. 50 kişilik.
+			- Manuel olabilir.
+		- Sosyal medya bağlantıları
+			- Sosyal medyayı bağladıkça, gerçek kişi olduğuna bir işaret olur.
+			- Telefon numarası da.
+		- Özet
+			- 3 tane sahicilik girdisi olacak:
+				- 1. Oylamaların zaman içinde dağılımı
+				- 2. Rastgele seçenek seçimi
+				- 3. Sosyal medya bağlantıları
+		- Kontrol soruları
+			- Aşağıdaki seçenekleri küçükten büyüğe sırala
+			- Objektif bilgi soruları
+			- Captcha gibi tarif edebiliriz kullanıcılara
+		- Bu problemde çok fazla ıraksak düşünmedik.
+			- Çünkü problemin sınırları oldukça kısıtlı. Çok fazla dağılmanın çok anlamı olmayacaktı.
+
+
